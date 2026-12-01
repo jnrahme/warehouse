@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: admin@pypi.org\n"
 "POT-Creation-Date: 2020-12-29 13:51+0200\n"
-"PO-Revision-Date: 2026-11-22 00:18+0000\n"
+"PO-Revision-Date: 2026-12-01 18:05+0000\n"
 "Last-Translator: phlostically <phlostically@users.noreply.hosted.weblate.org>"
 "\n"
 "Language-Team: Esperanto <https://hosted.weblate.org/projects/pypa/warehouse/"
@@ -155,14 +155,12 @@ msgid "The name is too long. Choose a name with 100 characters or less."
 msgstr "La nomo estas tro longa. Elektu nomon de maksimume 100 signoj."
 
 #: warehouse/accounts/forms.py:590
-#, fuzzy
-#| msgid "Double dashes are not allowed in the name"
 msgid "URLs are not allowed in the name field."
-msgstr "Duobla streketo estas malpermesata en la nomo"
+msgstr "Retadreso estas malpermesata en la noma kampo."
 
 #: warehouse/accounts/forms.py:600
 msgid "You must agree to the Terms of Service and Acceptable Use Policy."
-msgstr ""
+msgstr "Vi devas konsenti al la Uzokondiĉoj kaj Reguloj pri Akceptebla Uzado."
 
 #: warehouse/accounts/forms.py:688
 msgid "Invalid TOTP code."
@@ -185,15 +183,12 @@ msgid "The username isn't valid. Try again."
 msgstr "La salutnomo ne validas. Reprovu."
 
 #: warehouse/accounts/views.py:121
-#, fuzzy
-#| msgid ""
-#| "There have been too many unsuccessful login attempts. Try again later."
 msgid ""
 "There have been too many unsuccessful login attempts. You have been locked "
 "out for Please try again later."
 msgstr ""
-"Okazis troo da nesukcesaj salutaj provoj. Vi ne povos saluti dum {}. Reprovu "
-"poste."
+"Okazis troo da nesukcesaj ensalutaj provoj. Vi ne povos ensaluti dum iom da "
+"tempo. Bonvolu reprovi poste."
 
 #: warehouse/accounts/views.py:141
 #, python-brace-format
@@ -245,22 +240,17 @@ msgstr ""
 msgid ""
 "Too many registration attempts from your network. Please try again in $"
 "{time}."
-msgstr ""
+msgstr "Troo da provoj registri el via reto. Bonvolu reprovi post ${time}."
 
 #: warehouse/accounts/views.py:841
-#, fuzzy
-#| msgid ""
-#| "There have been too many unsuccessful login attempts. Try again later."
 msgid ""
 "Too many registration attempts from your network. Please try again later."
-msgstr ""
-"Okazis troo da nesukcesaj salutaj provoj. Vi ne povos saluti dum {}. Reprovu "
-"poste."
+msgstr "Troo da provoj registri el via reto. Bonvolu reprovi poste."
 
 #: warehouse/accounts/views.py:899
 msgid ""
 "Too many password reset requests from your network. Please try again later."
-msgstr ""
+msgstr "Troo da petoj restarigi pasvorton el via reto. Bonvolu reprovi poste."
 
 #: warehouse/accounts/views.py:996
 msgid "Expired token: request a new password reset link"
@@ -319,10 +309,12 @@ msgid ""
 "Device details didn't match, please try again from the device you originally "
 "used to log in."
 msgstr ""
+"Aparataj detaloj ne kongruas. Bonvolu reprovi per la aparato antaŭe uzita de "
+"vi por ensaluti."
 
 #: warehouse/accounts/views.py:1153
 msgid "Your login has been confirmed and this device is now recognized."
-msgstr ""
+msgstr "Via ensaluto estas konfirmita. Ĉi tiu aparato estas nun rekonata."
 
 #: warehouse/accounts/views.py:1179
 msgid "Expired token: request a new email verification link"
@@ -383,6 +375,8 @@ msgid ""
 "Invalid invitation: the inviting user no longer exists. Please ask a "
 "remaining owner to reissue your invitation."
 msgstr ""
+"Nevalida invito: la invitanta uzanto ne plu ekzistas. Bonvolu peti restantan "
+"posedanton por reinviti vin."
 
 #: warehouse/accounts/views.py:1368
 #, python-brace-format
@@ -432,7 +426,7 @@ msgstr "Vi estas nun ${role} de la projekto '${project_name}'."
 #, python-brace-format
 msgid "Please review our updated <a href=\"${tos_url}\">Terms of Service</a>."
 msgstr ""
-"Bonvolu tralegi niajn ĝisdatigitajn <a href=\"${tos_url}\">Uzkondiĉojn</a>."
+"Bonvolu tralegi niajn ĝisdatigitajn <a href=\"${tos_url}\">Uzokondiĉojn</a>."
 
 #: warehouse/accounts/views.py:1948 warehouse/accounts/views.py:2242
 #: warehouse/manage/views/oidc_publishers.py:126
@@ -447,7 +441,7 @@ msgstr ""
 #: warehouse/manage/views/organizations.py:1928
 #, python-brace-format
 msgid "disabled. See ${docs_url} for details."
-msgstr ""
+msgstr "malŝaltita. Vidu ${docs_url} por detaloj."
 
 #: warehouse/accounts/views.py:1997
 #: warehouse/manage/views/organizations.py:1950
@@ -494,17 +488,14 @@ msgstr ""
 
 #: warehouse/accounts/views.py:2089
 #: warehouse/manage/views/organizations.py:2047
-#, fuzzy
-#| msgid ""
-#| "This trusted publisher has already been registered. Please contact PyPI's "
-#| "admins if this wasn't intentional."
 msgid ""
 "A pending trusted publisher matching this configuration has already been "
 "registered for a different project name. Please contact PyPI's admins if "
 "this wasn't intentional."
 msgstr ""
-"Jen jam registrita fidata eldonanto. Bonvolu kontakti la administrantojn de "
-"PyPi, se vi ne intencis tion."
+"Estonta fidata organizaĵo kongrua kun ĉi tiu agordo estas jam registrita por "
+"alia projekta nomo. Bonvolu kontakti la administrantojn de PyPi, se vi ne "
+"intencis tion."
 
 #: warehouse/accounts/views.py:2112
 #: warehouse/manage/views/organizations.py:2071
@@ -637,12 +628,12 @@ msgstr ""
 "Ne necesas sciigi nin tiome ☺. Priskribu per maksimume 1024 skribsignoj."
 
 #: warehouse/manage/forms.py:793
-#, fuzzy, python-brace-format
-#| msgid "You have already submitted the maximum number of "
+#, python-brace-format
 msgid ""
 "You have already submitted the maximum number of Organization requests ($"
 "{count})."
-msgstr "Vi jam submetis la maksimuman nombron de "
+msgstr ""
+"Vi jam submetis la maksimuman nombron de petoj por organizaĵo (${count})."
 
 #: warehouse/manage/forms.py:826
 msgid "Choose a team name with 50 characters or less."
@@ -711,11 +702,11 @@ msgstr ""
 #: warehouse/manage/views/__init__.py:1386
 msgid ""
 "Could not delete project - acknowledge all of the consequences to continue"
-msgstr ""
+msgstr "Ne eblis forviŝi projekton: agnosku ĉiujn konsekvencojn por efektivigi"
 
 #: warehouse/manage/views/__init__.py:1502
 msgid "This release is in quarantine and cannot be modified."
-msgstr ""
+msgstr "Jen kvarantenigita eldono, ne modifebla."
 
 #: warehouse/manage/views/__init__.py:1526
 #: warehouse/manage/views/__init__.py:1614
@@ -739,7 +730,7 @@ msgstr "Ne eblis forigi eldonon – "
 #: warehouse/manage/views/__init__.py:1755
 msgid ""
 "Could not delete release - acknowledge all of the consequences to continue"
-msgstr ""
+msgstr "Ne eblis forviŝi eldonon: agnosku ĉiujn konsekvencojn por efektivigi"
 
 #: warehouse/manage/views/__init__.py:1856
 msgid "Could not find file"
@@ -751,11 +742,12 @@ msgstr "Ne eblis forviŝi dosieron – "
 
 #: warehouse/manage/views/__init__.py:1871
 msgid "Could not delete file - acknowledge all of the consequences to continue"
-msgstr ""
+msgstr "Ne eblis forviŝi dosieron: agnosku ĉiujn konsekvencojn por efektivigi"
 
 #: warehouse/manage/views/__init__.py:2001
 msgid "Cannot add collaborator. Organization is not in good standing."
 msgstr ""
+"Ne povas aldoni kunlaboranto, ĉar la organizaĵo ne estas en taŭga stato."
 
 #: warehouse/manage/views/__init__.py:2030
 #, python-brace-format
@@ -831,7 +823,7 @@ msgstr "Malsukcesis OAuth ĉe GitHub: ${error}"
 
 #: warehouse/manage/views/account_associations.py:86
 msgid "No authorization code received from GitHub"
-msgstr ""
+msgstr "Neniu aŭtentikiga kodo ricevita el GitHub"
 
 #: warehouse/manage/views/account_associations.py:135
 #, python-brace-format
@@ -845,7 +837,7 @@ msgstr "Malsukcesis konekti konton ĉe GitHub: ${error}"
 
 #: warehouse/manage/views/account_associations.py:154
 msgid "An unexpected error occurred while connecting your GitHub account"
-msgstr ""
+msgstr "Okazis neatendita eraro dum konektado al via konto ĉe GitHub"
 
 #: warehouse/manage/views/account_associations.py:221
 #, python-brace-format
@@ -854,7 +846,7 @@ msgstr "Malsukcesis OAuth ĉe GitLab: ${error}"
 
 #: warehouse/manage/views/account_associations.py:231
 msgid "No authorization code received from GitLab"
-msgstr ""
+msgstr "Neniu aŭtentikiga kodo ricevita el GitLab"
 
 #: warehouse/manage/views/account_associations.py:281
 #, python-brace-format
@@ -880,10 +872,8 @@ msgid "Failed to remove account association"
 msgstr "Malsukcesis forigi kontan asocion"
 
 #: warehouse/manage/views/oidc_publishers.py:185
-#, fuzzy
-#| msgid "The trusted publisher could not be registered"
 msgid "The trusted publisher could not be constrained"
-msgstr "Ne eblis registri la fidatan eldonanton"
+msgstr "Ne eblis limigi la fidatan eldonanton"
 
 #: warehouse/manage/views/oidc_publishers.py:300
 #, python-brace-format
@@ -926,12 +916,14 @@ msgid ""
 "This organization is deactivated. To reactivate it, email "
 "support+orgs@pypi.org."
 msgstr ""
+"Jen malaktivigita organizaĵo. Por reaktivigi ĝin, kontaktu "
+"support+orgs@pypi.org."
 
 #: warehouse/manage/views/organizations.py:970
 msgid ""
 "This organization has created too many new projects recently. Try again "
 "later."
-msgstr ""
+msgstr "Ĉi tiu organizaĵo kreis troon da novaj projektoj ĵus. Reprovu poste."
 
 #: warehouse/manage/views/organizations.py:978
 #, python-brace-format
@@ -939,6 +931,7 @@ msgid ""
 "This organization has created too many new projects recently. Try again in $"
 "{time}."
 msgstr ""
+"Ĉi tiu organizaĵo kreis troon da novaj projektoj ĵus. Reprovu post ${time}."
 
 #: warehouse/manage/views/organizations.py:1027
 #, python-brace-format
@@ -957,7 +950,7 @@ msgstr ""
 
 #: warehouse/manage/views/organizations.py:1067
 msgid "Cannot invite new member. Organization is not in good standing."
-msgstr ""
+msgstr "Ne povas inviti novan anon, ĉar la organizaĵo ne estas en taŭga stato."
 
 #: warehouse/manage/views/organizations.py:1235
 #: warehouse/manage/views/organizations.py:1279
@@ -1006,7 +999,7 @@ msgid ""
 "module name)"
 msgstr ""
 "Jen malpermesata projekta nomo (kiu konfliktas kun la nomo de modulo en la "
-"norma biblioteko de Python)"
+"Pitona norma biblioteko)"
 
 #: warehouse/oidc/forms/_core.py:100 warehouse/oidc/forms/_core.py:111
 msgid "Specify a publisher ID"
@@ -1152,16 +1145,13 @@ msgid "Choose GitLab issuer URL"
 msgstr "Elekti retadreson de ĵetongenerilo ĉe GitHub"
 
 #: warehouse/oidc/forms/gitlab.py:113
-#, fuzzy
-#| msgid "Workflow name must end with .yml or .yaml"
 msgid "Top-level pipeline file path must end with .yml or .yaml"
-msgstr "Nomo de laborfluo devas finiĝi per .yml aŭ .yaml"
+msgstr ""
+"Dosierloko de supranivela ĉenstabla dosiero devas finiĝi per .yml aŭ .yaml"
 
 #: warehouse/oidc/forms/gitlab.py:117
-#, fuzzy
-#| msgid "Top-level pipeline file path"
 msgid "Top-level pipeline file path cannot start or end with /"
-msgstr "Supranivela ĉenstabla dosierloko"
+msgstr "Supranivela ĉenstabla dosierloko ne povas komenciĝi aŭ finiĝi per /"
 
 #: warehouse/packaging/forms.py:17
 msgid "Provide an Inspector link to specific lines of code."
@@ -1169,7 +1159,7 @@ msgstr ""
 
 #: warehouse/packaging/views.py:361
 msgid "Your report has been recorded. Thank you for your help."
-msgstr ""
+msgstr "Via raporto sendiĝis. Dankon pro via helpo."
 
 #: warehouse/static/js/warehouse/controllers/clipboard_controller.js:50
 msgid "Copied"
@@ -1177,10 +1167,8 @@ msgstr "Kopiita"
 
 #: warehouse/static/js/warehouse/controllers/filter_list_controller.js:548
 #: warehouse/templates/includes/packaging/project-security.html:197
-#, fuzzy
-#| msgid "Copy a direct link to the current filters"
 msgid "No files match the current filters."
-msgstr "Kopii rektan hiperligon al la aktualaj filtriloj"
+msgstr "Neniu dosiero kongruas kun la aktualaj filtriloj."
 
 #: warehouse/static/js/warehouse/controllers/filter_list_controller.js:554
 msgid "Showing %1 of %2 file."
@@ -1282,7 +1270,7 @@ msgstr "Kaj nun por io <br> <span>tute malsama</span>"
 
 #: warehouse/templates/404.html:24
 msgid "Monty Python - The Cheese Shop Sketch"
-msgstr "Monty Python - La Sceno de la Fromaĝobutiko"
+msgstr "Monty Python - La Skeĉo de la Fromaĝobutiko"
 
 #: warehouse/templates/404.html:33 warehouse/templates/500.html:18
 #: warehouse/templates/accounts/register.html:36
@@ -1467,8 +1455,8 @@ msgid ""
 "The Python Package Index (PyPI) is a repository of software for the Python "
 "programming language."
 msgstr ""
-"La Python Package Index (PyPI) estas deponejo de programaroj por la "
-"programlingvo Python."
+"La Pitono-Pakindekso (PyPI) estas deponejo de programaroj por la "
+"programlingvo Pitono."
 
 #: warehouse/templates/base.html:148
 msgid "RSS: 40 latest updates"
@@ -1515,9 +1503,8 @@ msgid ""
 "that allows you to try distribution tools and processes without affecting "
 "the real index."
 msgstr ""
-"Vi uzas la Provan PyPI — apartan kopion de la Python Package Index, kiu "
-"ebligas provadon de la distribuaj iloj kaj procedoj sen modifo de la reala "
-"indekso."
+"Vi uzas la Provan PyPI — apartan kopion de la Pitono-Pakindekso, kiu ebligas "
+"provadon de la distribuaj iloj kaj procedoj sen modifo de la reala indekso."
 
 #: warehouse/templates/base.html:261
 msgid ""
@@ -1549,19 +1536,15 @@ msgid "Search projects"
 msgstr "Serĉi projektojn"
 
 #: warehouse/templates/base.html:363
-#, fuzzy, python-format
-#| msgid ""
-#| "<strong>Single</strong> thank you tweet from the <a href=\"%(href)s\" "
-#| "title=\"%(title)s\" target=\"_blank\" rel=\"noopener\">Python Software "
-#| "Foundation</a>"
+#, python-format
 msgid ""
 "Developed and maintained by the <a href=\"%(href)s\" title=\"%(title)s\" "
 "target=\"_blank\" rel=\"noopener\">Python Software Foundation</a> and Python "
 "community, for the Python community."
 msgstr ""
-"<strong>Unu</strong> danka Twitter-mesaĝo de la <a href=\"%(href)s\" "
-"title=\"%(title)s\" target=\"_blank\" rel=\"noopener\">Python Software "
-"Foundation</a>"
+"Evoluigata kaj mastrumata de <a href=\"%(href)s\" title=\"%(title)s\" "
+"target=\"_blank\" rel=\"noopener\">Python Software Foundation</a> kaj la "
+"Pitona komunumo, por la Pitona komunumo."
 
 #: warehouse/templates/base.html:370
 msgid "Status:"
@@ -1588,10 +1571,8 @@ msgid "PyPI documentation"
 msgstr "Dokumentaro pri PyPI"
 
 #: warehouse/templates/base.html:386
-#, fuzzy
-#| msgid "Settings"
 msgid "Getting help"
-msgstr "Agordoj"
+msgstr "Helpiĝi"
 
 #: warehouse/templates/base.html:392
 msgid "Installing packages"
@@ -1602,10 +1583,8 @@ msgid "Uploading packages"
 msgstr "Alŝuto de pakoj"
 
 #: warehouse/templates/base.html:404
-#, fuzzy
-#| msgid "Python Packaging User Guide"
 msgid "Packaging user guide"
-msgstr "Manlibro por Python-Uzantoj pri Pakado"
+msgstr "Manlibro por uzantoj pri pakado"
 
 #: warehouse/templates/base.html:410 warehouse/templates/pages/sitemap.html:31
 msgid "About PyPI"
@@ -1702,16 +1681,13 @@ msgid "Site map"
 msgstr "Paĝarmapo"
 
 #: warehouse/templates/base.html:523
-#, fuzzy, python-format
-#| msgid ""
-#| "<a href=\"%(href)s\" title=\"%(title)s\" target=\"_blank\" "
-#| "rel=\"noopener\">See more details on using hashes here.</a>"
+#, python-format
 msgid ""
 "Deployed from <a href=\"%(href)s\" title=\"%(title)s\" target=\"_blank\" "
 "rel=\"noopener\"><code>%(sha)s</code></a>"
 msgstr ""
-"<a href=\"%(href)s\" title=\"%(title)s\" target=\"_blank\" "
-"rel=\"noopener\">Jen pliaj detaloj pri uzado de haketaĵoj.</a>"
+"Disponigita el <a href=\"%(href)s\" title=\"%(title)s\" target=\"_blank\" "
+"rel=\"noopener\"><code>%(sha)s</code></a>"
 
 #: warehouse/templates/confirm-action.html:4
 msgid "Confirm Action"
@@ -1731,20 +1707,19 @@ msgstr "Reen al la ĉefpaĝo"
 
 #: warehouse/templates/index.html:4
 msgid "The Python Package Index"
-msgstr "La Python Package Index"
+msgstr "La Pitono-Pakindekso"
 
 #: warehouse/templates/index.html:18
 msgid "Test Python package publishing with the Test Python Package Index"
-msgstr "Provu publikigon de Python-pakoj per la Prova Python Package Index"
+msgstr "Provu publikigon de Pitonaj pakoj per la Prova Pitono-Pakindekso"
 
 #: warehouse/templates/index.html:20
 msgid "Develop the codebase behind PyPI with the Dev Python Package Index"
-msgstr "Evoluigu la kodon de PyPI per la Prova Python Package Index"
+msgstr "Evoluigu la kodon de PyPI per la Prova Pitono-Pakindekso"
 
 #: warehouse/templates/index.html:22
 msgid "Find, install and publish Python packages with the Python Package Index"
-msgstr ""
-"Trovu, instalu, kaj publikigu Python-pakojn per la Python Package Index"
+msgstr "Trovu, instalu, kaj publikigu Pitonajn pakojn per la Pitono-Pakindekso"
 
 #: warehouse/templates/index.html:49
 #, python-format
@@ -1752,11 +1727,11 @@ msgid "Or <a href=\"%(href)s\">browse projects</a>"
 msgstr "Aŭ <a href=\"%(href)s\">foliumu projektojn</a>"
 
 #: warehouse/templates/index.html:52
-#, fuzzy, python-format
-#| msgid "Invited to join <a href=\"%(href)s\">%(organization_name)s</a>"
+#, python-format
 msgid ""
 "Publishing as a team? Use an <a href=\"%(href)s\">organization account</a>"
-msgstr "Invito aliĝi al <a href=\"%(href)s\">%(organization_name)s</a>"
+msgstr ""
+"Ĉu eldonanta kiel teamo? Uzu <a href=\"%(href)s\">organizaĵan konton</a>"
 
 #: warehouse/templates/index.html:59
 #, python-format
@@ -1792,7 +1767,7 @@ msgid ""
 "community."
 msgstr ""
 "PyPI helpas vin trovi kaj instali programarojn evoluigatajn kaj komunigitajn "
-"de la Python-komunumo."
+"de la Pitona komunumo."
 
 #: warehouse/templates/index.html:104
 msgid "Learn about installing packages"
@@ -1804,7 +1779,7 @@ msgstr "Aŭtoroj de pakoj uzas PyPI por distribui siajn programarojn."
 
 #: warehouse/templates/index.html:111
 msgid "Learn how to package your Python code for PyPI"
-msgstr "Lernu kiel paki vian Python-kodon por PyPI"
+msgstr "Lernu kiel paki vian Pitonan kodon por PyPI"
 
 #: warehouse/templates/accounts/login.html:5
 #: warehouse/templates/accounts/recovery-code.html:5
@@ -1985,8 +1960,8 @@ msgid ""
 "rel=\"noopener\">Python Packaging User Guide</a>."
 msgstr ""
 "Por pli da informo pri alŝuto de projektoj al PyPI, vizitu la paĝon <a "
-"href=\"%(href)s\" title=\"%(title)s\" target=\"_blank\" "
-"rel=\"noopener\">Manlibro por Python-Uzantoj pri Pakado</a>."
+"href=\"%(href)s\" title=\"%(title)s\" target=\"_blank\" rel=\"noopener\">"
+"Manlibro por Pitono-Uzantoj pri Pakado</a>."
 
 #: warehouse/templates/upload.html:17
 #, python-format
@@ -2255,14 +2230,15 @@ msgstr "Ne afiŝu trudaĵojn, nek distribuu fiprogramojn."
 
 #: warehouse/templates/accounts/register.html:32
 msgid "Do not upload deliberately obfuscated code."
-msgstr ""
+msgstr "Ne alŝutu kodon intence igitan malfacile legebla."
 
 #: warehouse/templates/accounts/register.html:33
-#, fuzzy, python-format
-#| msgid "Do not use %(title)s for any illegal or harmful activities."
+#, python-format
 msgid ""
 "Do not use %(title)s as a file host, or split large files across releases."
-msgstr "Ne uzu %(title)s por kontraŭleĝaj aŭ fiaj agoj."
+msgstr ""
+"Ne uzu %(title)s kiel dosierkonservejon, kaj ne dispartig grandajn dosierojn "
+"tra eldonoj."
 
 #: warehouse/templates/accounts/register.html:36
 #, python-format
@@ -2273,6 +2249,11 @@ msgid ""
 "href=\"%(security_page)s\">published security policy</a> and coordinate "
 "through proper disclosure channels."
 msgstr ""
+"Por pliaj informoj, bonvolu legi la plenan <a href=\"%(aup)s\" title=\"%"
+"(external)s\" target=\"_blank\" rel=\"noopener\">Regulojn pri akceptebla "
+"uzado</a>. Se vi estas esploristo pri sekureco, bonvolu legi niajn <a "
+"href=\"%(security_page)s\">oficialajn regulojn pri sekureco</a> kaj "
+"kunordigi per taŭgaj kanaloj pri diskonigo."
 
 #: warehouse/templates/accounts/register.html:49
 msgid ""
@@ -2339,19 +2320,15 @@ msgid "Select a password"
 msgstr "Elektu pasvorton"
 
 #: warehouse/templates/accounts/register.html:209
-#, fuzzy, python-format
-#| msgid ""
-#| "This password appears in a security breach or has been compromised and "
-#| "cannot be used. Please refer to the <a href=\"/help/#compromised-"
-#| "password\">FAQ</a> for more information."
+#, python-format
 msgid ""
 "This password appears in a security breach or has been compromised and "
 "cannot be used. Please refer to the <a href=\"%(href)s\">documentation</a> "
 "for more information."
 msgstr ""
 "Ĉi tiu pasvorto difektiĝis pro sekureca breĉo aŭ estas kompromitita kaj tial "
-"evitenda. Bonvolu konsulti la <a href=\"/help/#compromised-password\">Oftajn "
-"Demandojn</a> por pliaj informoj."
+"evitenda. Bonvolu konsulti la <a href=\"%(href)s\">dokumentaron</a> por "
+"pliaj informoj."
 
 #: warehouse/templates/accounts/register.html:217
 msgid ""
@@ -2361,21 +2338,17 @@ msgid ""
 msgstr ""
 
 #: warehouse/templates/accounts/register.html:222
-#, fuzzy, python-format
-#| msgid ""
-#| "Duo Mobile for <a href=\"%(android_href)s\" title=\"%(title)s\" "
-#| "target=\"_blank\" rel=\"noopener\">Android</a> or <a "
-#| "href=\"%(ios_href)s\" title=\"%(title)s\" target=\"_blank\" "
-#| "rel=\"noopener\">iOS</a>"
+#, python-format
 msgid ""
 "I agree to the <a href=\"%(tos)s\" title=\"%(external)s\" target=\"_blank\" "
 "rel=\"noopener\">PyPI Terms of Service</a> and <a href=\"%(aup)s\" "
 "title=\"%(external)s\" target=\"_blank\" rel=\"noopener\">Acceptable Use "
 "Policy</a>."
 msgstr ""
-"Duo Mobile por <a href=\"%(android_href)s\" title=\"%(title)s\" "
-"target=\"_blank\" rel=\"noopener\">Android</a> aŭ <a href=\"%(ios_href)s\" "
-"title=\"%(title)s\" target=\"_blank\" rel=\"noopener\">iOS</a>"
+"Mi konsentas al la <a href=\"%(tos)s\" title=\"%(external)s\" "
+"target=\"_blank\" rel=\"noopener\">Uzokondiĉjo de PyPI</a> kaj <a href=\"%"
+"(aup)s\" title=\"%(external)s\" target=\"_blank\" rel=\"noopener\">Reguloj "
+"pri Akceptebla Uzado</a>."
 
 #: warehouse/templates/accounts/register.html:243
 msgid "Create account"
@@ -2567,19 +2540,14 @@ msgid "Your PyPI account <strong>%(username)s</strong> has been deleted."
 msgstr "Via PyPI-konto <strong>%(username)s</strong> estas forigita."
 
 #: warehouse/templates/email/added-as-collaborator/body.html:9
-#, fuzzy, python-format
-#| msgid ""
-#| "You have been added as <strong><a href=\"%(role_faq_url)s\">%(role)s</a></"
-#| "strong> to the %(site)s project <a "
-#| "href=\"%(project_url)s\">%(project_name)s</a> by <a "
-#| "href=\"%(initiator_url)s\">%(initiator_username)s</a>."
+#, python-format
 msgid ""
 "You have been added as <strong><a href=\"%(role_docs_url)s\">%(role)s</a></"
 "strong> to the %(site)s project <a "
 "href=\"%(project_url)s\">%(project_name)s</a> by <a "
 "href=\"%(initiator_url)s\">%(initiator_username)s</a>."
 msgstr ""
-"Vi fariĝis <strong><a href=\"%(role_faq_url)s\">%(role)s</a></strong> de la "
+"Vi fariĝis <strong><a href=\"%(role_docs_url)s\">%(role)s</a></strong> de la "
 "projekto <a href=\"%(project_url)s\">%(project_name)s</a> ĉe %(site)s fare "
 "de <a href=\"%(initiator_url)s\">%(initiator_username)s</a>."
 
@@ -2762,10 +2730,8 @@ msgid "Manage organization"
 msgstr "Administri organizaĵon"
 
 #: warehouse/templates/email/new-organization-approved/body.html:20
-#, fuzzy
-#| msgid "Requires:"
 msgid "Action Required:"
-msgstr "Postulas:"
+msgstr "Ago postulata:"
 
 #: warehouse/templates/email/new-organization-approved/body.html:20
 msgid ""
@@ -2792,7 +2758,7 @@ msgstr ""
 #: warehouse/templates/email/new-organization-approved/body.html:29
 #: warehouse/templates/includes/manage/company-org-survey-callout.html:14
 msgid "Interested in a PyPI service agreement?"
-msgstr ""
+msgstr "Ĉu vin interesas servokontrakto kun PyPI?"
 
 #: warehouse/templates/email/new-organization-approved/body.html:29
 msgid ""
@@ -2802,11 +2768,11 @@ msgstr ""
 
 #: warehouse/templates/email/new-organization-approved/body.html:29
 msgid "Fill out our service agreement interest survey"
-msgstr ""
+msgstr "Respondu al nia sondo pri intereso pri servokontrakto"
 
 #: warehouse/templates/email/new-organization-approved/body.html:29
 msgid "and we'll follow up."
-msgstr ""
+msgstr "kaj ni respondos."
 
 #: warehouse/templates/email/new-organization-approved/body.html:33
 msgid "– The PyPI Team"
@@ -3178,19 +3144,15 @@ msgstr ""
 "de PyPI aŭ sendita al HaveIBeenPwned."
 
 #: warehouse/templates/email/password-compromised-hibp/body.html:29
-#, fuzzy, python-format
-#| msgid ""
-#| "For more information, see our <a href=\"%(faq_url)s\">FAQ</a>. For help, "
-#| "you can email <a href=\"%(email_href)s\">%(email_address)s</a> to "
-#| "communicate with the PyPI administrators."
+#, python-format
 msgid ""
 "For more information, see our <a href=\"%(docs_url)s\">user documentation</"
 "a>. For help, you can email <a href=\"%(email_href)s\">%(email_address)s</a> "
 "to communicate with the PyPI administrators."
 msgstr ""
-"Por pliaj informoj, vidu niajn <a href=\"%(faq_url)s\">Oftajn Demanadojn</"
-"a>. Por helpo, vi povas mesaĝi ĉe <a "
-"href=\"%(email_href)s\">%(email_address)s</a> al la administrantoj de PyPI."
+"Por pliaj informoj, vidu nian <a href=\"%(docs_url)s\">dokumentaron por "
+"uzantoj</a>. Por helpo, vi povas mesaĝi ĉe <a href=\"%(email_href)s\">%"
+"(email_address)s</a> al la administrantoj de PyPI."
 
 #: warehouse/templates/email/password-reset/body.html:5
 #, python-format
@@ -3619,10 +3581,8 @@ msgstr "Publika profilo"
 
 #: warehouse/templates/includes/file-details.html:8
 #: warehouse/templates/includes/packaging/project-navigation.html:55
-#, fuzzy
-#| msgid "Releases"
 msgid "Release files"
-msgstr "Eldonoj"
+msgstr "Eldonaj dosieroj"
 
 #: warehouse/templates/includes/file-details.html:16
 msgid "Download URL"
@@ -3735,14 +3695,12 @@ msgid "Success"
 msgstr "Sukceso"
 
 #: warehouse/templates/includes/language-dropdown.html:3
-#, fuzzy
-#| msgid "Organization"
 msgid "Localization"
-msgstr "Organizaĵo"
+msgstr "Tradukado"
 
 #: warehouse/templates/includes/language-dropdown.html:8
 msgid "Change language"
-msgstr ""
+msgstr "Ŝanĝi lingvon"
 
 #: warehouse/templates/includes/language-dropdown.html:14
 msgid "Languages"
@@ -3806,7 +3764,7 @@ msgid ""
 msgstr ""
 "Vi ankoraŭ alŝutis neniun projekton al PyPI. Por lerni kiel komenci, vizitu "
 "la <a href=\"%(href)s\" title=\"%(title)s\" target=\"_blank\" "
-"rel=\"noopener\">Manlibron por Python-Uzantoj pri Pakado</a>"
+"rel=\"noopener\">Manlibron por Pitono-Uzantoj pri Pakado</a>"
 
 #: warehouse/templates/includes/accounts/profile-callout.html:11
 #, python-format
@@ -3837,31 +3795,26 @@ msgid ""
 msgstr ""
 
 #: warehouse/templates/includes/manage/company-org-survey-callout.html:19
-#, fuzzy, python-format
-#| msgid ""
-#| "<strong>Quarterly</strong> thank you tweet from the <a href=\"%(href)s\" "
-#| "title=\"%(title)s\" target=\"_blank\" rel=\"noopener\">PyPI Twitter "
-#| "account</a>"
+#, python-format
 msgid ""
 "Tell us what you need by filling out the <a href=\"%(href)s\" "
 "title=\"%(title)s\" target=\"_blank\" rel=\"noopener\">PyPI Service "
 "Agreement Interest</a> survey and we'll follow up."
 msgstr ""
-"<strong>Ĉiujarkvaronaj</strong> dankaj Twitter-mesaĝoj de la <a "
-"href=\"%(href)s\" title=\"%(title)s\" target=\"_blank\" "
-"rel=\"noopener\">Twitter-konto de PyPI</a>"
+"Sciigu nin pri viaj bezonoj per <a href=\"%(href)s\" title=\"%(title)s\" "
+"target=\"_blank\" rel=\"noopener\">la sondo de intereso pri servokontrakto "
+"kun PyPI</a>, kaj ni respondos."
 
 #: warehouse/templates/includes/manage/company-org-survey-callout.html:23
-#, fuzzy, python-format
-#| msgid ""
-#| "You are receiving this because you are an owner of this organization."
+#, python-format
 msgid ""
 "You are seeing this because you belong to the company organization %(orgs)s."
 msgid_plural ""
 "You are seeing this because you belong to these company organizations: "
 "%(orgs)s."
-msgstr[0] "Vi ricevas ĉi tiun, ĉar vi estas posedanto de tiu organizaĵo."
-msgstr[1] "Vi ricevas ĉi tiun, ĉar vi estas posedanto de tiu organizaĵo."
+msgstr[0] "Vi vidas ĉi tion, ĉar vi apartenas al la firmaa organizaĵo %(orgs)s."
+msgstr[1] ""
+"Vi vidas ĉi tion, ĉar vi apartenas al la jenaj firmaaj organizaĵoj: %(orgs)s."
 
 #: warehouse/templates/includes/manage/manage-organization-menu.html:2
 #, python-format
@@ -3964,26 +3917,21 @@ msgid "Metadata"
 msgstr "Metadatumoj"
 
 #: warehouse/templates/includes/packaging/project-files.html:9
-#, fuzzy, python-format
-#| msgid "Files for %(project_name)s, version %(version)s"
+#, python-format
 msgid "Release files for %(name)s %(version)s"
-msgstr "Dosieroj por %(project_name)s, versio %(version)s"
+msgstr "Eldonaj dosieroj por %(name)s %(version)s"
 
 #: warehouse/templates/includes/packaging/project-files.html:11
-#, fuzzy, python-format
-#| msgid ""
-#| "For recent statistics on uptime and performance, see <a href=\"%(href)s\" "
-#| "title=\"%(title)s\" target=\"_blank\" rel=\"noopener\">our status page</"
-#| "a>."
+#, python-format
 msgid ""
 "For a detailed explanation of source distributions (sdists) and built "
 "distributions (wheels), please see the <a href=\"%(href)s\" "
 "title=\"%(title)s\" target=\"_blank\" rel=\"noopener\">package formats "
 "documentation</a>."
 msgstr ""
-"Por ĵusaj statistikoj pri la daŭro de funkciado kaj la rendimento, vidu <a "
-"href=\"%(href)s\" title=\"%(title)s\" target=\"_blank\" "
-"rel=\"noopener\">nian paĝon pri la stato</a>."
+"Por detala klarigo pri fonta distribuo (sdist) kaj konstruita distribuo "
+"(wheel), bonvolu legi <a href=\"%(href)s\" title=\"%(title)s\" "
+"target=\"_blank\" rel=\"noopener\">la dokumentaron pri pakformoj</a>."
 
 #: warehouse/templates/includes/packaging/project-files.html:17
 msgid "Source distribution (sdist)"
@@ -3994,7 +3942,7 @@ msgstr[1] "Fontaj distribuoj (sdist)"
 #: warehouse/templates/includes/packaging/project-files.html:24
 #, python-format
 msgid "Source distribution for %(name)s %(version)s"
-msgstr ""
+msgstr "Fonta distribuo por %(name)s %(version)s"
 
 #: warehouse/templates/includes/packaging/project-files.html:27
 #: warehouse/templates/includes/packaging/project-files.html:109
@@ -4016,14 +3964,14 @@ msgstr "Agoj"
 #: warehouse/templates/includes/packaging/security/warning-for-file-list.html:141
 msgid "File added late"
 msgid_plural "Files added late"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Dosiero aldonita malfrue"
+msgstr[1] "Dosieroj aldonitaj malfrue"
 
 #: warehouse/templates/includes/packaging/project-files.html:62
 #: warehouse/templates/includes/packaging/project-files.html:239
 #, python-format
 msgid "Details <span class=\"sr-only\">for %(filename)s</span>"
-msgstr ""
+msgstr "Detaloj <span class=\"sr-only\">pri %(filename)s</span>"
 
 #: warehouse/templates/includes/packaging/project-files.html:74
 msgid "Built distribution (wheel)"
@@ -4041,12 +3989,12 @@ msgstr "Serĉi wheel-ojn"
 
 #: warehouse/templates/includes/packaging/project-files.html:93
 msgid "Search wheels by file name"
-msgstr ""
+msgstr "Serĉi wheel per dosiernomo"
 
 #: warehouse/templates/includes/packaging/project-files.html:106
 #, python-format
 msgid "Table of built distributions (wheels) for %(name)s %(version)s"
-msgstr ""
+msgstr "Tabelo de konstruitaj distribuoj (wheel) por %(name)s %(version)s"
 
 #: warehouse/templates/includes/packaging/project-files.html:112
 #: warehouse/templates/includes/packaging/project-files.html:123
@@ -4075,11 +4023,11 @@ msgstr "Restarigi"
 
 #: warehouse/templates/includes/packaging/project-files.html:217
 msgid "Legacy Egg format"
-msgstr ""
+msgstr "Malaktuala dosierformo Egg"
 
 #: warehouse/templates/includes/packaging/project-files.html:255
 msgid "Total release size:"
-msgstr ""
+msgstr "Totala grando de eldono:"
 
 #: warehouse/templates/includes/packaging/project-header.html:45
 msgid "Copy PIP instructions"
@@ -4246,20 +4194,16 @@ msgid "Report project as malware"
 msgstr "Akuzi projekton kiel fiprogramon"
 
 #: warehouse/templates/includes/packaging/project-security.html:16
-#, fuzzy
-#| msgid "Upload date"
 msgid "Upload timing"
-msgstr "Dato de alŝuto"
+msgstr "Tempo de alŝuto"
 
 #: warehouse/templates/includes/packaging/metadata/key-dates.html:65
 #: warehouse/templates/includes/packaging/project-security.html:20
 #: warehouse/templates/includes/packaging/project-status.html:58
-#, fuzzy
-#| msgid "Release date"
 msgid "Release file added late"
 msgid_plural "Release files added late"
-msgstr[0] "Dato de eldono"
-msgstr[1] "Dato de eldono"
+msgstr[0] "Eldona dosiero aldonita malfrue"
+msgstr[1] "Eldonaj dosieroj aldonitaj malfrue"
 
 #: warehouse/templates/includes/packaging/project-security.html:25
 #: warehouse/templates/includes/packaging/security/warning-for-file-list.html:146
@@ -4271,7 +4215,11 @@ msgid_plural ""
 "%(count)s files were uploaded more than %(days)s days after the first file "
 "in this release."
 msgstr[0] ""
+"%(count)s dosiero alŝutuĝis %(days)s tagojn post la unua dosiero en ĉi tiu "
+"eldono."
 msgstr[1] ""
+"%(count)s dosieroj alŝutuĝis %(days)s tagojn post la unua dosiero en ĉi tiu "
+"eldono."
 
 #: warehouse/templates/includes/packaging/project-security.html:29
 #: warehouse/templates/includes/packaging/security/warning-for-file-detail.html:91
@@ -4282,13 +4230,11 @@ msgid ""
 msgstr ""
 
 #: warehouse/templates/includes/packaging/project-security.html:63
-#, fuzzy, python-format
-#| msgid "%(count)s file"
-#| msgid_plural "%(count)s files"
+#, python-format
 msgid "Select from %(count)s file"
 msgid_plural "Select from %(count)s files"
-msgstr[0] "%(count)s dosiero"
-msgstr[1] "%(count)s dosieroj"
+msgstr[0] "Elekti el %(count)s dosiero"
+msgstr[1] "Elekti el %(count)s dosieroj"
 
 #: warehouse/templates/includes/packaging/project-security.html:82
 msgid "Filter files"
@@ -4299,21 +4245,16 @@ msgid "File type"
 msgstr "Tipo de dosiero"
 
 #: warehouse/templates/includes/packaging/project-security.html:135
-#, fuzzy
-#| msgid "Source Distribution"
-#| msgid_plural "Source Distributions"
 msgid "Source Distribution (sdist)"
-msgstr "Fonta distribuo"
+msgstr "Fonta distribuo (sdist)"
 
 #: warehouse/templates/includes/packaging/project-security.html:147
 msgid "Wheel"
 msgstr "Wheel"
 
 #: warehouse/templates/includes/packaging/project-security.html:199
-#, fuzzy
-#| msgid "Delete file"
 msgid "Reset filters"
-msgstr "Forigi dosieron"
+msgstr "Restarigi filtrilojn"
 
 #: warehouse/templates/includes/packaging/project-security.html:235
 #, python-format
@@ -4331,7 +4272,11 @@ msgid_plural ""
 "Attestations for <a href=\"%(href)s\" data-project-tabs-target=\"tab\" data-"
 "action=\"project-tabs#tabClick\">%(filename)s</a>"
 msgstr[0] ""
+"Atesto pri <a href=\"%(href)s\" data-project-tabs-target=\"tab\" data-"
+"action=\"project-tabs#tabClick\">%(filename)s</a>"
 msgstr[1] ""
+"Atestoj pri <a href=\"%(href)s\" data-project-tabs-target=\"tab\" data-"
+"action=\"project-tabs#tabClick\">%(filename)s</a>"
 
 #: warehouse/templates/includes/packaging/project-security.html:277
 msgid "This file was uploaded without provenance metadata."
@@ -4339,7 +4284,7 @@ msgstr "Jen dosiero alŝutita sen originpruvaj metadatumoj."
 
 #: warehouse/templates/includes/packaging/project-security.html:285
 msgid "A note on package security"
-msgstr ""
+msgstr "Noto pri sekureco de pakoj"
 
 #: warehouse/templates/includes/packaging/project-security.html:287
 msgid ""
@@ -4362,6 +4307,8 @@ msgid ""
 "A previous release had provenance metadata, but this release does not. <a "
 "href=\"%(href)s\">View details</a>."
 msgstr ""
+"Antaŭa eldono havis originpruvajn metadatumojn, sed ĉi tiu eldono ne havas "
+"tion. <a href=\"%(href)s\">Vidu detalojn</a>."
 
 #: warehouse/templates/includes/packaging/project-status.html:25
 #, python-format
@@ -4383,6 +4330,8 @@ msgid ""
 "%(without_count)s of %(total_count)s release files were uploaded without "
 "provenance metadata. <a href=\"%(href)s\">View details</a>."
 msgstr ""
+"%(without_count)s el %(total_count)s eldonaj dosieroj alŝutiĝis sen "
+"originpruvaj metadatumoj. <a href=\"%(href)s\">Vidu detalojn</a>."
 
 #: warehouse/templates/includes/packaging/project-status.html:63
 #, python-format
@@ -4409,6 +4358,8 @@ msgid ""
 "This project has been <a href=\"%(href)s\">quarantined</a> by PyPI admins. "
 "It cannot be installed or modified until a security review is complete."
 msgstr ""
+"Jen projekto <a href=\"%(href)s\">kvarantenigita</a> de la administrantoj de "
+"PyPI. Ĝi ne estas instalebla nek modifebla ĝis fino de revizio pri sekureco."
 
 #: warehouse/templates/includes/packaging/project-status.html:91
 #, python-format
@@ -4416,13 +4367,15 @@ msgid ""
 "This release has been <a href=\"%(href)s\">quarantined</a> by PyPI admins. "
 "It cannot be installed or modified until a security review is complete."
 msgstr ""
+"Jen eldono <a href=\"%(href)s\">kvarantenigita</a> de la administrantoj de "
+"PyPI. Ĝi ne estas instalebla nek modifebla ĝis fino de revizio pri sekureco."
 
 #: warehouse/templates/includes/packaging/project-status.html:94
 #: warehouse/templates/includes/packaging/project-status.html:110
-#, fuzzy, python-format
-#| msgid "<a href=\"%(href)s\">Version %(version)s</a> yanked"
+#, python-format
 msgid "Consider using <a href=\"%(href)s\">release %(version)s</a> instead."
-msgstr "<a href=\"%(href)s\">Versio %(version)s</a> fortirita"
+msgstr ""
+"Konsideru uzi <a href=\"%(href)s\">la eldonon %(version)s</a> anstataŭe."
 
 #: warehouse/templates/includes/packaging/project-status.html:107
 #, python-format
@@ -4430,10 +4383,12 @@ msgid ""
 "This release has been <a href=\"%(href)s\">yanked</a> by its maintainers, "
 "and will be ignored by installers, except when explicitly specified."
 msgstr ""
+"Jen eldono <a href=\"%(href)s\">fortirita</a> de ĝiaj prizorgantoj, kiun "
+"instaliloj ignoras, krom se ĝi estis eksplicite specifita."
 
 #: warehouse/templates/includes/packaging/project-status.html:114
 msgid "Reason given by maintainers:"
-msgstr ""
+msgstr "Kialo donita de prizorgantoj:"
 
 #: warehouse/templates/includes/packaging/project-status.html:127
 #, python-format
@@ -4441,6 +4396,8 @@ msgid ""
 "This project has been <a href=\"%(href)s\">archived</a> by its maintainers, "
 "and is no longer receiving any updates."
 msgstr ""
+"Jen projekto <a href=\"%(href)s\">enarĥivigita</a> de ĝiaj prizorgantoj, kiu "
+"ne plu ricevas ĝisdatigojn."
 
 #: warehouse/templates/includes/packaging/project-status.html:139
 #, python-format
@@ -4458,16 +4415,15 @@ msgstr "Klasigiloj"
 
 #: warehouse/templates/includes/packaging/metadata/credits.html:3
 msgid "Credits"
-msgstr ""
+msgstr "Dankoj"
 
 #: warehouse/templates/includes/packaging/metadata/credits.html:8
 #: warehouse/templates/includes/packaging/metadata/github-statistics.html:12
 #: warehouse/templates/includes/packaging/metadata/gitlab-statistics.html:11
 #: warehouse/templates/includes/packaging/metadata/provenance.html:70
-#, fuzzy, python-format
-#| msgid "Verified by PyPI on %(release_date)s"
+#, python-format
 msgid "Data verified by PyPI on&nbsp;%(date)s"
-msgstr "Konfirmita de PyPI je %(release_date)s"
+msgstr "Datumoj konfirmitaj de PyPI je&nbsp;%(date)s"
 
 #: warehouse/templates/includes/packaging/metadata/credits.html:9
 msgid ""
@@ -4543,10 +4499,8 @@ msgid ""
 msgstr ""
 
 #: warehouse/templates/includes/packaging/metadata/gitlab-statistics.html:57
-#, fuzzy
-#| msgid "Open merge requests:"
 msgid "Open merge requests"
-msgstr "Malfermitaj kunigpetoj:"
+msgstr "Malfermitaj kunigpetoj"
 
 #: warehouse/templates/includes/packaging/metadata/key-dates.html:3
 msgid "Key dates"
@@ -4604,21 +4558,19 @@ msgstr "Plej nova versio"
 
 #: warehouse/templates/includes/packaging/metadata/license.html:5
 msgid "License expression"
-msgstr "Licenca esprimo"
+msgstr "Permesila esprimo"
 
 #: warehouse/templates/includes/packaging/metadata/license.html:8
-#, fuzzy
-#| msgid "License Expression"
 msgid "About license expressions"
-msgstr "Licenco-Esprimo"
+msgstr "Pri permesilo-esprimoj"
 
 #: warehouse/templates/includes/packaging/metadata/license.html:16
 msgid "View SPDX License List"
-msgstr ""
+msgstr "Vidi liston de SPDX-Permesiloj"
 
 #: warehouse/templates/includes/packaging/metadata/license.html:20
 msgid "License"
-msgstr "Licenco"
+msgstr "Permesilo"
 
 #: warehouse/templates/includes/packaging/metadata/maintainers.html:3
 #, python-brace-format
@@ -4626,13 +4578,11 @@ msgid "Avatar for {username} from gravatar.com"
 msgstr "Avataro de {username} ĉe gravatar.com"
 
 #: warehouse/templates/includes/packaging/metadata/maintainers.html:20
-#, fuzzy, python-format
-#| msgid "%(count)s organization owner"
-#| msgid_plural "%(count)s organization owners"
+#, python-format
 msgid "%(count)s maintainer"
 msgid_plural "%(count)s maintainers"
-msgstr[0] "%(count)s posedanto de organizaĵo"
-msgstr[1] "%(count)s posedantoj de organizaĵo"
+msgstr[0] "%(count)s prizorganto"
+msgstr[1] "%(count)s prizorgantoj"
 
 #: warehouse/templates/includes/packaging/metadata/organization.html:3
 #: warehouse/templates/manage/account/publishing.html:37
@@ -4672,6 +4622,8 @@ msgstr "Pri originpruvo"
 #: warehouse/templates/includes/packaging/metadata/provenance.html:27
 msgid "A previous release had provenance metadata, but this release does not."
 msgstr ""
+"Antaŭa eldono havis originpruvajn metadatumojn, sed ĉi tiu eldono ne havas "
+"tion."
 
 #: warehouse/templates/includes/packaging/metadata/provenance.html:35
 msgid ""
@@ -4692,6 +4644,8 @@ msgid ""
 "%(without_count)s of %(total_count)s release files were uploaded without "
 "provenance metadata."
 msgstr ""
+"%(without_count)s el %(total_count)s eldonaj dosieroj alŝutiĝis sen "
+"originpruvaj metadatumoj."
 
 #: warehouse/templates/includes/packaging/metadata/provenance.html:63
 #: warehouse/templates/includes/packaging/metadata/provenance.html:90
@@ -4706,20 +4660,18 @@ msgstr ""
 
 #: warehouse/templates/includes/packaging/metadata/provenance.html:80
 msgid "Both files in this release have provenance metadata."
-msgstr ""
+msgstr "Ambaŭ dosieroj en ĉi tiu eldono havas originpruvajn metadatumojn."
 
 #: warehouse/templates/includes/packaging/metadata/provenance.html:82
 #, python-format
 msgid "%(count)s file in this release has provenance metadata."
 msgid_plural "All %(count)s files in this release have provenance metadata."
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%(count)s dosiero en ĉi tiu eldono havas originpruvan metadatumon."
+msgstr[1] "%(count)s dosieroj en ĉi tiu eldono havas originpruvajn metadatumojn."
 
 #: warehouse/templates/includes/packaging/metadata/provides-extra.html:3
-#, fuzzy
-#| msgid "Provides-Extra:"
 msgid "Provides Extra"
-msgstr "Provides-Extra:"
+msgstr "Provizas ekstre"
 
 #: warehouse/templates/includes/packaging/metadata/requires-python.html:3
 msgid "Requires"
@@ -4728,14 +4680,12 @@ msgstr "Postulas"
 #: warehouse/templates/includes/packaging/security/attestation.html:47
 #: warehouse/templates/includes/packaging/security/attestation.html:54
 msgid "SLSA Build Provenance"
-msgstr ""
+msgstr "Konstrua originpruvo de SLSA"
 
 #: warehouse/templates/includes/packaging/security/attestation.html:49
 #: warehouse/templates/includes/packaging/security/attestation.html:56
-#, fuzzy
-#| msgid "Publisher"
 msgid "PyPI Publish"
-msgstr "Eldonanto"
+msgstr "Eldonado ĉe PyPI"
 
 #: warehouse/templates/includes/packaging/security/attestation.html:59
 msgid "Attestation"
@@ -4757,15 +4707,17 @@ msgstr ""
 #, python-format
 msgid "Built by %(platform_name)s, verified by PyPI on %(verified_date)s."
 msgstr ""
+"Konstruita de %(platform_name)s, konfirmita de PyPI je %(verified_date)s."
 
 #: warehouse/templates/includes/packaging/security/attestation.html:73
 #, python-format
 msgid "Signed by %(platform_name)s, verified by PyPI on %(verified_date)s."
 msgstr ""
+"Subskribita de %(platform_name)s, konfirmita de PyPI ĉe %(verified_date)s."
 
 #: warehouse/templates/includes/packaging/security/attestation.html:81
 msgid "Sigstore transparency entry"
-msgstr ""
+msgstr "ero pri travidebleco ĉe Sigstore"
 
 #: warehouse/templates/includes/packaging/security/attestation.html:81
 msgid "Transparency log"
@@ -4780,10 +4732,8 @@ msgid "Build platform"
 msgstr "Platformo de konstruo"
 
 #: warehouse/templates/includes/packaging/security/attestation.html:98
-#, fuzzy
-#| msgid "Publishing"
 msgid "Publishing platform"
-msgstr "Eldonado"
+msgstr "Eldona platformo"
 
 #: warehouse/templates/includes/packaging/security/attestation.html:107
 msgid "Build repository"
@@ -4795,13 +4745,11 @@ msgstr "Eldona deponejo"
 
 #: warehouse/templates/includes/packaging/security/attestation.html:119
 msgid "Build commit"
-msgstr ""
+msgstr "Enmeto de konstruo"
 
 #: warehouse/templates/includes/packaging/security/attestation.html:121
-#, fuzzy
-#| msgid "Publishing"
 msgid "Publishing commit"
-msgstr "Eldonado"
+msgstr "Enmeto de eldono"
 
 #: warehouse/templates/includes/packaging/security/attestation.html:133
 msgid "Build account"
@@ -4812,10 +4760,8 @@ msgid "Publisher account"
 msgstr "Konto de eldonanto"
 
 #: warehouse/templates/includes/packaging/security/attestation.html:144
-#, fuzzy
-#| msgid "More information needed"
 msgid "No identity information found"
-msgstr "Pli da informoj necesas"
+msgstr "Neniu informo troviĝis pri identeco"
 
 #: warehouse/templates/includes/packaging/security/attestation.html:160
 msgid "Build"
@@ -4826,15 +4772,12 @@ msgid "Workflow"
 msgstr "Laborfluo"
 
 #: warehouse/templates/includes/packaging/security/attestation.html:170
-#, fuzzy
-#| msgid "Built Distribution"
-#| msgid_plural "Built Distributions"
 msgid "Build instructions"
-msgstr "Duuma distribuo"
+msgstr "Instrukcioj pri konstruado"
 
 #: warehouse/templates/includes/packaging/security/attestation.html:172
 msgid "Publishing configuration"
-msgstr ""
+msgstr "Eldonaj agordoj"
 
 #: warehouse/templates/includes/packaging/security/attestation.html:182
 msgid "Build logs"
@@ -4845,10 +4788,8 @@ msgid "Publishing logs"
 msgstr "Protokoloj pri eldonado"
 
 #: warehouse/templates/includes/packaging/security/attestation.html:194
-#, fuzzy
-#| msgid "Copy PIP instructions"
 msgid "No build instructions found"
-msgstr "Kopii instrukcion por PIP"
+msgstr "Troviĝis neniu instrukcio pri konstruado"
 
 #: warehouse/templates/includes/packaging/security/attestation.html:198
 msgid "No publishing configuration found"
@@ -4866,16 +4807,12 @@ msgid "Subject"
 msgstr "Temo"
 
 #: warehouse/templates/includes/packaging/security/attestation.html:235
-#, fuzzy
-#| msgid "Verify application"
 msgid "Verifying attestations"
-msgstr "Kontroli la aplikaĵon"
+msgstr "Konfirmante atestojn"
 
 #: warehouse/templates/includes/packaging/security/attestation.html:240
-#, fuzzy
-#| msgid "More information needed"
 msgid "No artifact information found"
-msgstr "Pli da informoj necesas"
+msgstr "Neniu informo troviĝis pri artefakto"
 
 #: warehouse/templates/includes/packaging/security/changed-provenance.html:12
 msgid ""
@@ -4915,10 +4852,8 @@ msgstr "Konto"
 #: warehouse/templates/includes/packaging/security/changed-provenance.html:44
 #: warehouse/templates/includes/packaging/security/changed-provenance.html:91
 #: warehouse/templates/includes/packaging/security/lost-provenance.html:20
-#, fuzzy
-#| msgid "Remove"
 msgid "Removed"
-msgstr "Forigi"
+msgstr "Forigita"
 
 #: warehouse/templates/includes/packaging/security/changed-provenance.html:63
 #: warehouse/templates/includes/packaging/security/changed-provenance.html:108
@@ -4954,7 +4889,7 @@ msgstr ""
 
 #: warehouse/templates/includes/packaging/security/full-provenance.html:9
 msgid "Both files in this release have been uploaded with provenance metadata."
-msgstr ""
+msgstr "Ambaŭ dosieroj en ĉi tiu eldono alŝutiĝis kun originpruvaj metadatumoj."
 
 #: warehouse/templates/includes/packaging/security/full-provenance.html:11
 #, python-format
@@ -4964,7 +4899,10 @@ msgid_plural ""
 "All %(count)s files in this release have been uploaded with provenance "
 "metadata."
 msgstr[0] ""
+"%(count)s dosiero en ĉi tiu eldono alŝutiĝis kun originpruva metadatumo."
 msgstr[1] ""
+"Ĉiuj %(count)s dosieroj en ĉi tiu eldono alŝutiĝis kun originpruvaj "
+"metadatumoj."
 
 #: warehouse/templates/includes/packaging/security/inconsistent-provenance.html:11
 msgid ""
@@ -5030,6 +4968,8 @@ msgid ""
 "A previous release of these files had provenance metadata, but this release "
 "does not."
 msgstr ""
+"Antaŭa eldono de tiuj dosieroj havis originpruvajn metadatumojn, sed ĉi tiu "
+"eldono ne havas tion."
 
 #: warehouse/templates/includes/packaging/security/lost-provenance.html:14
 msgid "Release comparison"
@@ -5054,7 +4994,7 @@ msgstr "Neniu originpruvo trovita"
 #: warehouse/templates/includes/packaging/security/no-provenance.html:7
 msgid ""
 "None of the files in this release were uploaded with provenance metadata."
-msgstr ""
+msgstr "Neniu dosiero en ĉi tiu eldono alŝutiĝis kun originpruvaj metadatumouj."
 
 #: warehouse/templates/includes/packaging/security/partial-provenance.html:18
 msgid "Files with provenance"
@@ -5077,7 +5017,7 @@ msgstr "%(without_count)s el %(total_count)s dosieroj sen originpruvo"
 #: warehouse/templates/includes/packaging/security/warning-for-file-detail.html:11
 #: warehouse/templates/includes/packaging/security/warning-for-file-list.html:12
 msgid "Loss of provenance, with file added late"
-msgstr ""
+msgstr "Perdo de originpruvo kun malfrue aldonita dosiero"
 
 #: warehouse/templates/includes/packaging/security/warning-for-file-detail.html:14
 #: warehouse/templates/includes/packaging/security/warning-for-file-list.html:17
@@ -5117,7 +5057,7 @@ msgstr ""
 #: warehouse/templates/includes/packaging/security/warning-for-file-detail.html:30
 #: warehouse/templates/includes/packaging/security/warning-for-file-list.html:50
 msgid "Change of provenance, with file added late"
-msgstr ""
+msgstr "Ŝanĝo de originpruvo kun malfrue aldonita dosiero"
 
 #: warehouse/templates/includes/packaging/security/warning-for-file-detail.html:33
 #: warehouse/templates/includes/packaging/security/warning-for-file-list.html:55
@@ -5148,8 +5088,8 @@ msgstr ""
 #: warehouse/templates/includes/packaging/security/warning-for-file-list.html:84
 msgid "Inconsistent provenance, with file added late"
 msgid_plural "Inconsistent provenance, with files added late"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Nekohera originpruvo kun malfrue aldonita dosiero"
+msgstr[1] "Nekoheraj originpruvoj kun malfrue aldonita dosiero"
 
 #: warehouse/templates/includes/packaging/security/warning-for-file-detail.html:52
 msgid ""
@@ -5170,8 +5110,8 @@ msgstr ""
 #: warehouse/templates/includes/packaging/security/warning-for-file-list.html:114
 msgid "Incomplete provenance, with file added late"
 msgid_plural "Incomplete provenance, with files added late"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "Nekompleta originpruvo, kun dosiero aldonita malfrue"
+msgstr[1] "Nekompleta originpruvo, kun dosieroj aldonitaj malfrue"
 
 #: warehouse/templates/includes/packaging/security/warning-for-file-detail.html:72
 msgid ""
@@ -5198,7 +5138,7 @@ msgstr ""
 
 #: warehouse/templates/includes/packaging/security/warning-for-file-list.html:29
 msgid "Loss of provenance, with files added late"
-msgstr ""
+msgstr "Perdo de originpruvo kun malfrue aldonitaj dosieroj"
 
 #: warehouse/templates/includes/packaging/security/warning-for-file-list.html:34
 msgid ""
@@ -5232,7 +5172,7 @@ msgstr ""
 
 #: warehouse/templates/includes/packaging/security/warning-for-file-list.html:64
 msgid "Change of provenance, with files added late"
-msgstr ""
+msgstr "Ŝanĝo de originpruvo kun malfrue aldonitaj dosieroj"
 
 #: warehouse/templates/includes/packaging/security/warning-for-file-list.html:69
 msgid ""
@@ -5268,6 +5208,8 @@ msgid ""
 "%(without_count)s of %(total_count)s files were uploaded without provenance "
 "metadata."
 msgstr ""
+"%(without_count)s el %(total_count)s dosieroj alŝutiĝis sen originpruvaj "
+"metadatumoj."
 
 #: warehouse/templates/includes/packaging/security/warning-for-file-list.html:151
 msgid "We recommend inspecting the release files before installing."
@@ -6095,18 +6037,14 @@ msgstr ""
 
 #: warehouse/templates/manage/account.html:932
 #: warehouse/templates/manage/unverified-account.html:523
-#, fuzzy, python-format
-#| msgid ""
-#| "Events appear here as security-related actions occur on your account. If "
-#| "you notice anything suspicious, please <a href=\"%(faq_url)s\">secure "
-#| "your account</a> as soon as possible."
+#, python-format
 msgid ""
 "Events appear here as security-related actions occur on your account. If you "
 "notice anything suspicious, please <a href=\"%(docs_url)s\">secure your "
 "account</a> as soon as possible."
 msgstr ""
 "ventoj aperos ĉi tie, kiam okazos agoj pri sekureco de via konto. Se vi "
-"rimarkas suspektindaĵon, bonvolu <a href=\"%(faq_url)s\">sekurigi vian "
+"rimarkas suspektindaĵon, bonvolu <a href=\"%(docs_url)s\">sekurigi vian "
 "konton</a> baldaŭ laŭeble."
 
 #: warehouse/templates/manage/account.html:937
@@ -6212,13 +6150,7 @@ msgstr ""
 "href=\"%(delete_href)s\">forigi projekton</a>"
 
 #: warehouse/templates/manage/account.html:1002
-#, fuzzy, python-format
-#| msgid ""
-#| "Your account is currently the <strong>sole owner</strong> of %(count)s "
-#| "project."
-#| msgid_plural ""
-#| "Your account is currently the <strong>sole owner</strong> of %(count)s "
-#| "projects."
+#, python-format
 msgid ""
 "Your account is currently the <strong>sole owner</strong> of %(count)s "
 "organization."
@@ -6227,19 +6159,12 @@ msgid_plural ""
 "organizations."
 msgstr[0] ""
 "Via konto estas aktuale la <strong>sola posedanto</strong> de %(count)s "
-"projekto."
+"organizaĵo."
 msgstr[1] ""
 "Via konto estas aktuale la <strong>sola posedanto</strong> de %(count)s "
-"projektoj."
+"organizaĵoj."
 
 #: warehouse/templates/manage/account.html:1007
-#, fuzzy
-#| msgid ""
-#| "You must transfer ownership or delete this project before you can delete "
-#| "your account."
-#| msgid_plural ""
-#| "You must transfer ownership or delete these projects before you can "
-#| "delete your account."
 msgid ""
 "You must add another owner or delete this organization before you can delete "
 "your account."
@@ -6247,23 +6172,20 @@ msgid_plural ""
 "You must add another owner or delete these organizations before you can "
 "delete your account."
 msgstr[0] ""
-"Vi devas transdoni la posedrajton aŭ forviŝi ĉi tiun projekton antaŭ forviŝo "
-"de via konto."
+"Vi devas aldoni alian posedanton aŭ forviŝi ĉi tiun organizaĵon antaŭ "
+"forviŝo de via konto."
 msgstr[1] ""
-"Vi devas transdoni la posedrajtojn aŭ forviŝi ĉi tiujn projektojn antaŭ "
+"Vi devas aldoni alian posedanton aŭ forviŝi ĉi tiujn organizaĵojn antaŭ "
 "forviŝo de via konto."
 
 #: warehouse/templates/manage/account.html:1017
-#, fuzzy, python-format
-#| msgid ""
-#| "<a href=\"%(transfer_href)s\">transfer ownership</a> or <a "
-#| "href=\"%(delete_href)s\">delete project</a>"
+#, python-format
 msgid ""
 "<a href=\"%(roles_href)s\">add an owner</a> or <a "
 "href=\"%(delete_href)s\">delete organization</a>"
 msgstr ""
-"<a href=\"%(transfer_href)s\">transdoni posedrajton</a> aŭ <a "
-"href=\"%(delete_href)s\">forigi projekton</a>"
+"<a href=\"%(roles_href)s\">aldoni posedanton</a> aŭ <a href=\"%(delete_href)"
+"s\">forigi organizaĵon</a>"
 
 #: warehouse/templates/manage/account.html:1027
 #: warehouse/templates/manage/account/token.html:187
@@ -6515,40 +6437,25 @@ msgid "Enter your password to continue."
 msgstr "Entajpu vian pasvorton por daŭrigi."
 
 #: warehouse/templates/manage/manage_base.html:500
-#, fuzzy
-#| msgid ""
-#| "I understand that I am permanently deleting all files for the %"
-#| "(release_version)s release of this project."
 msgid ""
 "I understand that I am permanently deleting all releases for this project."
 msgstr ""
-"Mi komprenas, ke mi estas nemalfareble forviŝonta ĉiujn dosierojn de la "
-"eldono %(release_version)s de la projekto."
-
-#: warehouse/templates/manage/manage_base.html:506
-#, fuzzy
-#| msgid ""
-#| "I understand that my users will no longer be able to install this release "
-#| "of this project."
-msgid ""
-"I understand that my users will no longer be able to install this project."
-msgstr ""
-"Mi komprenas, ke miaj uzantoj ne plu povos instali ĉi tiun eldonon de la "
+"Mi komprenas, ke mi estas nemalfareble forviŝonta ĉiujn eldonoj de la "
 "projekto."
 
+#: warehouse/templates/manage/manage_base.html:506
+msgid ""
+"I understand that my users will no longer be able to install this project."
+msgstr "Mi komprenas, ke miaj uzantoj ne plu povos instali ĉi tiun projekton."
+
 #: warehouse/templates/manage/manage_base.html:512
-#, fuzzy, python-format
-#| msgid ""
-#| "I understand that I will <a href=\"%(href)s\" target=\"_blank\" "
-#| "rel=\"noopener\">not be able to re-upload any deleted files using the "
-#| "same file names</a>."
+#, python-format
 msgid ""
 "I understand that I will <a href=\"%(href)s\" target=\"_blank\" "
 "rel=\"noopener\">not be able to re-upload any deleted versions</a>."
 msgstr ""
-"Mi komprenas, ke mi <a href=\"%(href)s\" target=\"_blank\" "
-"rel=\"noopener\">ne povos realŝuti forviŝitajn dosierojn per la samaj "
-"dosiernomoj</a>."
+"Mi komprenas, ke mi <a href=\"%(href)s\" target=\"_blank\" rel=\"noopener\">"
+"ne povos realŝuti forviŝitajn versiojn</a>."
 
 #: warehouse/templates/manage/manage_base.html:518
 msgid ""
@@ -6557,19 +6464,14 @@ msgid ""
 msgstr ""
 
 #: warehouse/templates/manage/manage_base.html:524
-#, fuzzy, python-format
-#| msgid ""
-#| "I understand that I will <a href=\"%(href)s\" target=\"_blank\" "
-#| "rel=\"noopener\">not be able to re-upload any deleted files using the "
-#| "same file names</a>."
+#, python-format
 msgid ""
 "I understand that I may not be able to re-register the project name <a "
 "href=\"%(href)s\" target=\"_blank\" rel=\"noopener\">under some "
 "circumstances</a>."
 msgstr ""
-"Mi komprenas, ke mi <a href=\"%(href)s\" target=\"_blank\" "
-"rel=\"noopener\">ne povos realŝuti forviŝitajn dosierojn per la samaj "
-"dosiernomoj</a>."
+"Mi komprenas, ke mi eble ne povos reregistri la projektan nomon <a href=\"%"
+"(href)s\" target=\"_blank\" rel=\"noopener\">en kelkaj cirkonstancoj</a>."
 
 #: warehouse/templates/manage/manage_base.html:530
 #: warehouse/templates/manage/manage_base.html:564
@@ -6621,18 +6523,14 @@ msgstr ""
 "eldono de la projekto."
 
 #: warehouse/templates/manage/manage_base.html:586
-#, fuzzy, python-format
-#| msgid ""
-#| "I understand that I will <a href=%(href)s target=\"_blank\" "
-#| "rel=\"noopener\">not be able to re-upload a file using the same file "
-#| "name</a> %(filename)s."
+#, python-format
 msgid ""
 "I understand that I will <a href=\"%(href)s\" target=\"_blank\" "
 "rel=\"noopener\">not be able to re-upload a file using the same file name</"
 "a> %(filename)s."
 msgstr ""
-"Mi komprenas, ke mi <a href=%(href)s target=\"_blank\" rel=\"noopener\">ne "
-"povos realŝuti dosieron de la sama nomo</a> %(filename)s."
+"Mi komprenas, ke mi <a href=\"%(href)s\" target=\"_blank\" rel=\"noopener\">"
+"ne povos realŝuti dosieron de la sama nomo</a> %(filename)s."
 
 #: warehouse/templates/manage/manage_base.html:654
 msgid "Trusted Publisher Management"
@@ -7045,16 +6943,12 @@ msgid "This project has no releases"
 msgstr "Ĉi tiu projekto ne havas eldonojn"
 
 #: warehouse/templates/manage/projects.html:112
-#, fuzzy
-#| msgid "Archive project"
 msgid "Active Projects"
-msgstr "Enarĥivigi projekton"
+msgstr "Aktivaj projektoj"
 
 #: warehouse/templates/manage/projects.html:120
-#, fuzzy
-#| msgid "No projects"
 msgid "No active projects."
-msgstr "Neniu projekto"
+msgstr "Neniu aktiva projekto."
 
 #: warehouse/templates/manage/projects.html:124
 #, python-format
@@ -7065,13 +6959,11 @@ msgid ""
 msgstr ""
 "Vi ankoraŭ alŝutis neniun projekton al PyPI. Por lerni kiel komenci, vizitu "
 "la <a href=\"%(href)s\" target=\"_blank\" rel=\"noopener\">Manlibron por "
-"Python-Uzantoj pri Pakado</a>"
+"Pitono-Uzantoj pri Pakado</a>"
 
 #: warehouse/templates/manage/projects.html:132
-#, fuzzy
-#| msgid "Archive project"
 msgid "Archived Projects"
-msgstr "Enarĥivigi projekton"
+msgstr "Enarĥivigitaj projektoj"
 
 #: warehouse/templates/manage/unverified-account.html:4
 msgid "Activate your account"
@@ -7086,16 +6978,13 @@ msgstr ""
 "retpoŝta adreso antaŭ ol ŝanĝi ion ajn pri via konto."
 
 #: warehouse/templates/manage/unverified-account.html:222
-#, fuzzy, python-format
-#| msgid ""
-#| "If you cannot verify any email addresses listed, please see <a "
-#| "href=\"%(help_url)s\">%(help_url)s</a> to recover access to your account."
+#, python-format
 msgid ""
 "If you cannot verify any email addresses listed, please see <a "
 "href=\"%(docs_url)s\">%(docs_url)s</a> to recover access to your account."
 msgstr ""
 "Se vi ne povas konfirmi ajnan retpoŝtan adreson en la listo, bonvolu legi <a "
-"href=\"%(help_url)s\">%(help_url)s</a> por reatingi vian konton."
+"href=\"%(docs_url)s\">%(docs_url)s</a> por reatingi vian konton."
 
 #: warehouse/templates/manage/unverified-account.html:230
 msgid ""
@@ -7158,8 +7047,6 @@ msgstr ""
 #: warehouse/templates/manage/project/settings.html:97
 #: warehouse/templates/manage/project/settings.html:170
 #: warehouse/templates/manage/project/settings.html:259
-#, fuzzy
-#| msgid "Project name"
 msgid "Project Name"
 msgstr "Nomo de projekto"
 
@@ -7452,15 +7339,13 @@ msgstr ""
 #: warehouse/templates/manage/account/publishing.html:285
 #: warehouse/templates/manage/organization/publishing.html:302
 #: warehouse/templates/manage/project/publishing.html:272
-#, fuzzy, python-format
-#| msgid ""
-#| "Read more about Google's OpenID Connect support <a "
-#| "href=\"%(href)s\">here</a>."
+#, python-format
 msgid ""
 "Read more about ActiveState's OpenID Connect support <a "
 "href=\"%(href)s\">here</a>."
 msgstr ""
-"<a href=\"%(href)s\">Jen pli</a> pri la subteno de OpenID Connect ĉe Google."
+"<a href=\"%(href)s\">Jen pli</a> pri la subteno de OpenID Connect ĉe "
+"ActiveState."
 
 #: warehouse/templates/manage/account/publishing.html:318
 #: warehouse/templates/manage/project/publishing.html:286
@@ -7496,7 +7381,7 @@ msgstr "mia-projekto"
 #: warehouse/templates/manage/organization/publishing.html:365
 #: warehouse/templates/manage/project/publishing.html:316
 msgid "The ActiveState project that will build your Python artifact."
-msgstr "La projekto ĉe ActiveState konstruontan vian Python-artefakton."
+msgstr "La projekto ĉe ActiveState konstruontan vian Pitonan artefakton."
 
 #: warehouse/templates/manage/account/publishing.html:354
 #: warehouse/templates/manage/organization/publishing.html:371
@@ -7518,7 +7403,7 @@ msgid ""
 "Python artifact."
 msgstr ""
 "La salutnomo de la konto ĉe ActiveState, kiu ekigos la konstruadon de via "
-"Python-artefakto."
+"Pitona artefakto."
 
 #: warehouse/templates/manage/account/publishing.html:380
 msgid "Manage publishers"
@@ -7824,16 +7709,13 @@ msgid ""
 msgstr ""
 
 #: warehouse/templates/manage/account/token.html:120
-#, fuzzy, python-format
-#| msgid ""
-#| "For further instructions on how to use this token, <a "
-#| "href=\"%(href)s\">visit the PyPI help page</a>."
+#, python-format
 msgid ""
 "For further instructions on how to use this token, <a "
 "href=\"%(href)s\">visit the PyPI user documentation</a>."
 msgstr ""
-"Por pliaj instrukcioj pri la uzo de ĉi tiu ĵetono, <a "
-"href=\"%(href)s\">vizitu la helpopaĝon de PyPI</a>."
+"Por pliaj instrukcioj pri la uzo de ĉi tiu ĵetono, <a href=\"%(href)s\">"
+"vizitu la dokumentaron por uzantoj de PyPI</a>."
 
 #: warehouse/templates/manage/account/token.html:124
 msgid "Create another token"
@@ -7879,16 +7761,13 @@ msgstr ""
 "title=\"tempo-baza unufoja pasvorto\">TOTP</abbr></a>."
 
 #: warehouse/templates/manage/account/totp-provision.html:21
-#, fuzzy, python-format
-#| msgid ""
-#| "Visit <a href=\"%(href)s\">PyPI's help page</a> for a list of compatible "
-#| "applications."
+#, python-format
 msgid ""
 "Visit <a href=\"%(href)s\">PyPI's user documentation</a> for a list of "
 "compatible applications."
 msgstr ""
-"Vizitu <a href=\"%(href)s\">la helpopaĝon de PyPI</a> por listo de kongruaj "
-"programoj."
+"Vizitu <a href=\"%(href)s\">la dokumentaron por uzantoj de PyPI</a> por "
+"listo de kongruaj programoj."
 
 #: warehouse/templates/manage/account/totp-provision.html:26
 msgid "Set up your application"
@@ -8108,10 +7987,8 @@ msgstr "Submeti"
 
 #: warehouse/templates/manage/organization/application.html:117
 #: warehouse/templates/manage/organization/application.html:124
-#, fuzzy
-#| msgid "Organization Roles"
 msgid "Withdraw organization request"
-msgstr "Roloj de la organizaĵo"
+msgstr "Malsubmeti peton por organizaĵo"
 
 #: warehouse/templates/manage/organization/application.html:122
 msgid ""
@@ -8150,16 +8027,14 @@ msgid "%(organization_name)s organization deleted"
 msgstr "La organizaĵo «%(organization_name)s» estis forviŝita"
 
 #: warehouse/templates/manage/organization/history.html:24
-#, fuzzy, python-format
-#| msgid "%(organization_name)s organization declined"
+#, python-format
 msgid "%(organization_name)s organization deactivated"
-msgstr "La organizaĵo «%(organization_name)s» estis malaprobita"
+msgstr "La organizaĵo «%(organization_name)s» estis malaktivigita"
 
 #: warehouse/templates/manage/organization/history.html:26
-#, fuzzy, python-format
-#| msgid "%(organization_name)s organization created"
+#, python-format
 msgid "%(organization_name)s organization reactivated"
-msgstr "Organizaĵo %(organization_name)s kreiĝis"
+msgstr "Organizaĵo %(organization_name)s reaktiviĝis"
 
 #: warehouse/templates/manage/organization/history.html:28
 #, python-format
@@ -8170,10 +8045,9 @@ msgstr ""
 "«%(organization_name)s»"
 
 #: warehouse/templates/manage/organization/history.html:30
-#, fuzzy, python-format
-#| msgid "Organization Type: %(org_type)s"
+#, python-format
 msgid "Organization type changed from %(old_orgtype)s to %(new_orgtype)s"
-msgstr "Speco de organizaĵo: %(org_type)s"
+msgstr "Speco de organizaĵo ŝanĝiĝis de %(old_orgtype)s al %(new_orgtype)s"
 
 #: warehouse/templates/manage/organization/history.html:31
 #, python-format
@@ -8219,13 +8093,9 @@ msgstr ""
 "<a href=\"%(href)s\">%(username)s</a> eksiĝis kiel organizaĵa %(role_name)s"
 
 #: warehouse/templates/manage/organization/history.html:57
-#, fuzzy, python-format
-#| msgid ""
-#| "<a href=\"%(href)s\">%(username)s</a> removed as organization "
-#| "%(role_name)s"
+#, python-format
 msgid "A deleted user was removed as organization %(role_name)s"
-msgstr ""
-"<a href=\"%(href)s\">%(username)s</a> eksiĝis kiel organizaĵa %(role_name)s"
+msgstr "Forigita uzanto eksiĝis kiel organizaĵa %(role_name)s"
 
 #: warehouse/templates/manage/organization/history.html:63
 #, python-format
@@ -8262,16 +8132,13 @@ msgstr ""
 "organizaĵa %(role_name)s"
 
 #: warehouse/templates/manage/organization/history.html:81
-#, fuzzy, python-format
-#| msgid ""
-#| "Revoked invitation for <a href=\"%(href)s\">%(username)s</a> to join as "
-#| "organization %(role_name)s"
+#, python-format
 msgid ""
 "Revoked invitation for <a href=\"%(href)s\">%(username)s</a> to join the "
 "organization"
 msgstr ""
-"Nuligis inviton por <a href=\"%(href)s\">%(username)s</a> aliĝi kiel "
-"organizaĵa %(role_name)s"
+"Nuligis inviton por <a href=\"%(href)s\">%(username)s</a> aliĝi al la "
+"organizaĵo"
 
 #: warehouse/templates/manage/organization/history.html:87
 #, python-format
@@ -8357,12 +8224,12 @@ msgstr ""
 
 #: warehouse/templates/manage/organization/history.html:136
 msgid "Subscription started"
-msgstr ""
+msgstr "Abono komenciĝis"
 
 #: warehouse/templates/manage/organization/history.html:138
 #, python-format
 msgid "Subscription status changed to %(status)s"
-msgstr ""
+msgstr "Abonstato ŝanĝiĝis al %(status)s"
 
 #: warehouse/templates/manage/organization/history.html:141
 msgid "Subscription set to cancel at period end"
@@ -8370,12 +8237,12 @@ msgstr ""
 
 #: warehouse/templates/manage/organization/history.html:143
 msgid "Subscription canceled"
-msgstr ""
+msgstr "Abono nuligita"
 
 #: warehouse/templates/manage/organization/history.html:146
 #, python-format
 msgid "Canceled by: %(canceled_by)s"
-msgstr ""
+msgstr "Nuligita de: %(canceled_by)s"
 
 #: warehouse/templates/manage/organization/history.html:158
 msgid "Registered by:"
@@ -8493,7 +8360,7 @@ msgid ""
 msgstr ""
 "Komencu aldonante projekton posedatan de vi per la ĉi-suba formularo. Por "
 "lerni kiel krei novan projekton, legu la <a href=\"%(href)s\" "
-"target=\"_blank\" rel=\"noopener\">Manlibron por Python-Uzantoj pri Pakado</"
+"target=\"_blank\" rel=\"noopener\">Manlibron por Pitono-Uzantoj pri Pakado</"
 "a>"
 
 #: warehouse/templates/manage/organization/projects.html:88
@@ -8614,16 +8481,13 @@ msgid "Pending publishers for this organization"
 msgstr "Estontaj eldonantoj de ĉi tiu organizaĵo"
 
 #: warehouse/templates/manage/organization/publishing.html:457
-#, fuzzy, python-format
-#| msgid ""
-#| "<a href=\"%(href)s\">Verify your primary email address</a> before "
-#| "enabling two factor authentication on your account."
+#, python-format
 msgid ""
 "You must <a href=\"%(href)s\">verify your primary email address</a> before "
 "adding a new pending publisher."
 msgstr ""
-"<a href=\"%(href)s\">Kontrolu vian ĉefan retpoŝtan adreson</a> antaŭ ol "
-"starigi dupaŝan aŭtentikigon ĉe via konto."
+"Vi devas <a href=\"%(href)s\">konfirmi vian ĉefan retpoŝtan adreson</a> "
+"antaŭ ol aldoni novan estontan fidatan eldonanton."
 
 #: warehouse/templates/manage/organization/publishing.html:489
 msgid "You must be an organization owner to manage trusted publishers."
@@ -8858,10 +8722,8 @@ msgstr ""
 "malgraŭ tio."
 
 #: warehouse/templates/manage/organization/roles.html:391
-#, fuzzy
-#| msgid "Billing Inactive"
 msgid "Billing not yet activated"
-msgstr "Fakturado ne aktiva"
+msgstr "Fakturado ankoraŭ ne aktivigita"
 
 #: warehouse/templates/manage/organization/roles.html:392
 msgid ""
@@ -9237,16 +9099,13 @@ msgstr ""
 "projekta %(role_name)s"
 
 #: warehouse/templates/manage/project/history.html:154
-#, fuzzy, python-format
-#| msgid ""
-#| "Revoked invitation for <a href=\"%(href)s\">%(username)s</a> to join as "
-#| "project %(role_name)s"
+#, python-format
 msgid ""
 "Revoked invitation for <a href=\"%(href)s\">%(username)s</a> to join the "
 "project"
 msgstr ""
-"Nuligis inviton por <a href=\"%(href)s\">%(username)s</a> aliĝi kiel "
-"projekta %(role_name)s"
+"Nuligis inviton por <a href=\"%(href)s\">%(username)s</a> aliĝi al la "
+"projekto"
 
 #: warehouse/templates/manage/project/history.html:164
 #, python-format
@@ -9301,10 +9160,8 @@ msgid "Creator"
 msgstr "Kreinto"
 
 #: warehouse/templates/manage/project/history.html:232
-#, fuzzy
-#| msgid "Short-lived API token created"
 msgid "Short-lived API token revoked"
-msgstr "Provizora API-ĵetono kreiĝis"
+msgstr "Provizora API-ĵetono eksvalidiĝis"
 
 #: warehouse/templates/manage/project/history.html:234
 msgid "API token created"
@@ -9391,40 +9248,32 @@ msgid "Back to projects"
 msgstr "Reen al projektoj"
 
 #: warehouse/templates/manage/project/manage_project_base.html:51
-#, fuzzy
-#| msgid "This project has been quarantined"
 msgid "This project has been quarantined."
-msgstr "Jen kvarantenigita projekto"
+msgstr "Jen kvarantenigita projekto."
 
 #: warehouse/templates/manage/project/manage_project_base.html:53
-#, fuzzy
-#| msgid ""
-#| "While in quarantine, the project is not installable by clients, and "
-#| "cannot be being modified by its maintainers. PyPI Administrators will "
-#| "need to review this project before it can be restored."
 msgid ""
 "PyPI Admins need to review this project before it can be restored. While in "
 "quarantine, the project is not installable by clients, and cannot be being "
 "modified by its maintainers."
 msgstr ""
+"Administrantoj de PyPI devas revizii la projekton, antaŭ ol ĝi restaŭriĝos. "
 "Dum kvaranteno, la projekto estas ne instalebla far klientoj nek modifebla "
-"far siaj mastrumantoj. Necesas, ke administrantoj de PyPI reviziu la "
-"projekton, antaŭ ol ĝi restaŭriĝos."
+"far siaj mastrumantoj."
 
 #: warehouse/templates/manage/project/manage_project_base.html:60
 #: warehouse/templates/manage/project/release.html:46
-#, fuzzy, python-format
-#| msgid "Role in <a href=\"%(href)s\">%(organization_name)s</a> changed"
+#, python-format
 msgid ""
 "Read more in the <a href=\"%(href)s\">project in quarantine</a> "
 "documentation."
-msgstr "Rolo en <a href=\"%(href)s\">%(organization_name)s</a> ŝanĝiĝis"
+msgstr ""
+"Legu pli pri <a href=\"%(href)s\">kvarantenigitan projekton</a> en la "
+"dokumentaro."
 
 #: warehouse/templates/manage/project/manage_project_base.html:67
-#, fuzzy
-#| msgid "This project has been quarantined"
 msgid "This project has been archived."
-msgstr "Jen kvarantenigita projekto"
+msgstr "Jen enarĥivigita projekto."
 
 #: warehouse/templates/manage/project/publishing.html:9
 msgid ""
@@ -9517,25 +9366,18 @@ msgid "view release"
 msgstr "vidi eldonon"
 
 #: warehouse/templates/manage/project/release.html:36
-#, fuzzy
-#| msgid "This release has been yanked"
 msgid "This release has been quarantined."
-msgstr "Ĉi tiu eldono estis fortirita"
+msgstr "Jen kvarantenigita eldono."
 
 #: warehouse/templates/manage/project/release.html:38
-#, fuzzy
-#| msgid ""
-#| "While in quarantine, the project is not installable by clients, and "
-#| "cannot be being modified by its maintainers. PyPI Administrators will "
-#| "need to review this project before it can be restored."
 msgid ""
 "PyPI Admins need to review this release before it can be restored. While in "
 "quarantine, the release is not installable by clients, and cannot be "
 "modified by its maintainers. Other releases of this project are unaffected."
 msgstr ""
-"Dum kvaranteno, la projekto estas ne instalebla far klientoj nek modifebla "
-"far siaj mastrumantoj. Necesas, ke administrantoj de PyPI reviziu la "
-"projekton, antaŭ ol ĝi restaŭriĝos."
+"Administrantoj de PyPI devas revizii ĉi tiun eldonon antaŭ ol restaŭri ĝin. "
+"Dum kvaranteno, la eldono estas ne instalebla por klientoj nek modifebla por "
+"siaj mastrumantoj. Tio ne rilatas al aliaj eldonoj de ĉi tiu projekto."
 
 #: warehouse/templates/manage/project/release.html:54
 #, python-format
@@ -9555,7 +9397,7 @@ msgstr "Tipo"
 #: warehouse/templates/manage/project/release.html:59
 #: warehouse/templates/manage/project/release.html:78
 msgid "Python version"
-msgstr "Versio de Python"
+msgstr "Versio de Pitono"
 
 #: warehouse/templates/manage/project/release.html:91
 msgid "View file options"
@@ -9592,7 +9434,7 @@ msgid ""
 "target=\"_blank\" rel=\"noopener\">Python Packaging User Guide</a>"
 msgstr ""
 "Lernu kiel alŝuti dosierojn per la <a href=\"%(href)s\" title=\"%(title)s\" "
-"target=\"_blank\" rel=\"noopener\">Manlibro de Python-Uzanto pri Pakado</a>"
+"target=\"_blank\" rel=\"noopener\">Manlibro de Pitono-Uzantoj pri Pakado</a>"
 
 #: warehouse/templates/manage/project/release.html:156
 msgid "Release settings"
@@ -9713,21 +9555,15 @@ msgstr ""
 
 #: warehouse/templates/manage/project/release.html:221
 #: warehouse/templates/manage/project/releases.html:157
-#, fuzzy, python-format
-#| msgid ""
-#| "Consider <a href=\"%(yank_href)s\" title=\"%(title)s\" target=\"_blank\" "
-#| "rel=\"noopener\">yanking</a> this release, making a new release or a <a "
-#| "href=\"%(post_href)s\" title=\"%(title)s\" target=\"_blank\" "
-#| "rel=\"noopener\">post release</a> instead."
+#, python-format
 msgid ""
 "Consider <a href=\"%(yank_href)s\">yanking</a> this release, making a new "
 "release or a <a href=\"%(post_href)s\" title=\"%(title)s\" target=\"_blank\" "
 "rel=\"noopener\">post release</a> instead."
 msgstr ""
-"Konsideru <a href=\"%(yank_href)s\" title=\"%(title)s\" target=\"_blank\" "
-"rel=\"noopener\">fortiron</a> de ĉi tiu eldono, faron de nova eldono, aŭ <a "
-"href=\"%(post_href)s\" title=\"%(title)s\" target=\"_blank\" "
-"rel=\"noopener\">posteldonon</a> anstataŭe."
+"Konsideru <a href=\"%(yank_href)s\">fortiron</a> de ĉi tiu eldono, faron de "
+"nova eldono, aŭ <a href=\"%(post_href)s\" title=\"%(title)s\" "
+"target=\"_blank\" rel=\"noopener\">posteldonon</a> anstataŭe."
 
 #: warehouse/templates/manage/project/releases.html:6
 #, python-format
@@ -9799,9 +9635,9 @@ msgid ""
 "title=\"%(title)s\" target=\"_blank\" rel=\"noopener\">Python Packaging User "
 "Guide</a>"
 msgstr ""
-"Lernu kiel krei novan eldonon per la <a href=\"%(href)s\" "
-"title=\"%(title)s\" target=\"_blank\" rel=\"noopener\">Manlibro por Python-"
-"Uzantoj pri Pakado</a>"
+"Lernu kiel krei novan eldonon per la <a href=\"%(href)s\" title=\"%(title)"
+"s\" target=\"_blank\" rel=\"noopener\">Manlibro por Pitono-Uzantoj pri "
+"Pakado</a>"
 
 #: warehouse/templates/manage/project/roles.html:5
 #, python-format
@@ -9932,10 +9768,9 @@ msgstr "Grando de la projekto:"
 
 #: warehouse/templates/manage/project/settings.html:18
 #: warehouse/templates/manage/project/settings.html:25
-#, fuzzy, python-format
-#| msgid "<a href=\"%(help_url)s\">(request an increase)</a>"
+#, python-format
 msgid "<a href=\"%(docs_url)s\">(request an increase)</a>"
-msgstr "<a href=\"%(help_url)s\">(peti por pli da spaco)</a>"
+msgstr "<a href=\"%(docs_url)s\">(peti por pli da spaco)</a>"
 
 #: warehouse/templates/manage/project/settings.html:35
 #, python-format
@@ -9973,7 +9808,7 @@ msgstr ""
 "target=\"_blank\"><code>project</code> en via dosiero <code>pyproject.toml</"
 "code></a>. Ĝisdatigo de tiuj kampoj ne ŝanĝos la metadatumojn de malnovaj "
 "eldonoj. Vidu <a href=\"%(distribution_href)s\" rel=\"noopener\" "
-"target=\"_blank\">la Manlibron por Python-Uzantoj pri Pakado</a> por plia "
+"target=\"_blank\">la Manlibron por Pitono-Uzantoj pri Pakado</a> por plia "
 "helpo."
 
 #: warehouse/templates/manage/project/settings.html:76
@@ -10006,7 +9841,7 @@ msgid ""
 "Individual owners and maintainers of the project will retain their project "
 "permissions."
 msgstr ""
-"Individuaj posedantoj kaj mastrumantoj de la projekto retenos siajn "
+"Individuaj posedantoj kaj prizorgantoj de la projekto retenos siajn "
 "projektajn permesojn."
 
 #: warehouse/templates/manage/project/settings.html:93
@@ -10073,7 +9908,7 @@ msgid ""
 "All other individual owners and maintainers of the project will retain their "
 "project permissions."
 msgstr ""
-"Ĉiuj aliaj individuaj posedantoj kaj mastrumantoj de la projekto retenos "
+"Ĉiuj aliaj individuaj posedantoj kaj prizorgantoj de la projekto retenos "
 "siajn projektajn permesojn."
 
 #: warehouse/templates/manage/project/settings.html:170
@@ -10337,7 +10172,7 @@ msgstr "%(org)s ankoraŭ alŝutis neniun projekton al PyPI"
 #: warehouse/templates/packaging/detail.html:8
 #, python-format
 msgid "%(project_name)s is a package on the Python Package Index (PyPI)."
-msgstr ""
+msgstr "%(project_name)s estas pako ĉe la Pitono-Pakindekso (PyPI)."
 
 #: warehouse/templates/packaging/detail.html:13
 #, python-format
@@ -10423,27 +10258,22 @@ msgid ""
 "title=\"%(title)s\" target=\"_blank\" rel=\"noopener\"><abbr title=\"Python "
 "enhancement proposal\">PEP</abbr> 301</a>."
 msgstr ""
-"Instrukcioj pri aldonado de klasigiloj al projekto troviĝas en la <a "
-"href=\"%(ppug_href)s\" title=\"%(title)s\" target=\"_blank\" "
-"rel=\"noopener\">Manlibro por Python-Uzantoj pri Pakado</a>. Por legi la "
-"originalan normon pri klasigiloj, vidu <a href=\"%(pep301_href)s\" "
-"title=\"%(title)s\" target=\"_blank\" rel=\"noopener\"><abbr "
-"title=\"Proponon por plibonigo de Python\">PEP</abbr> 301</a>."
+"Instrukcioj pri aldonado de klasigiloj al projekto troviĝas en la <a href=\"%"
+"(ppug_href)s\" title=\"%(title)s\" target=\"_blank\" rel=\"noopener\">"
+"Manlibro por Pitono-Uzantoj pri Pakado</a>. Por legi la originalan normon "
+"pri klasigiloj, vidu <a href=\"%(pep301_href)s\" title=\"%(title)s\" "
+"target=\"_blank\" rel=\"noopener\"><abbr title=\"Proponon por plibonigo de "
+"Pitono\">PEP</abbr> 301</a>."
 
 #: warehouse/templates/pages/classifiers.html:29
-#, fuzzy
-#| msgid ""
-#| "To prevent a package from being uploaded to PyPI, use the special "
-#| "\"Private :: Do Not Upload\" classifier. PyPI will always reject packages "
-#| "with classifiers beginning with \"Private ::\"."
 msgid ""
 "To prevent a package from being uploaded to PyPI, use the special "
 "<code>Private :: Do Not Upload</code> classifier. PyPI will always reject "
 "packages with classifiers beginning with <code>Private ::</code>."
 msgstr ""
-"Por malhelpi alŝuti pakon al PyPI, uzu la specialan klasigilon «Private :: "
-"Do Not Upload». PyPI ĉiam malakceptos pakon kun klasigilo komenciĝanta per "
-"«Private ::»."
+"Por malhelpi alŝuti pakon al PyPI, uzu la specialan klasigilon <code>Private "
+":: Do Not Upload</code>. PyPI ĉiam malakceptos pakon kun klasigilo "
+"komenciĝanta per <code>Private ::</code>."
 
 #: warehouse/templates/pages/classifiers.html:33
 msgid ""
@@ -10469,7 +10299,7 @@ msgstr "Organizaĵoj de PyPI"
 
 #: warehouse/templates/pages/organizations.html:11
 msgid "Collaborate on your projects, as a team"
-msgstr ""
+msgstr "Kunlabori pri viaj projektoj teame"
 
 #: warehouse/templates/pages/organizations.html:14
 msgid ""
@@ -10478,12 +10308,11 @@ msgid ""
 msgstr ""
 
 #: warehouse/templates/pages/organizations.html:17
-#, fuzzy
-#| msgid "Project added to %(organization_name)s organization"
 msgid ""
 "Group your projects under one organization, with a shared organization "
 "profile"
-msgstr "Projekto aldonita al la organizaĵo %(organization_name)s"
+msgstr ""
+"Grupigu viajn projektojn sub unu organizaĵon, kun komuna organizaĵa profilo"
 
 #: warehouse/templates/pages/organizations.html:18
 msgid ""
@@ -10498,10 +10327,8 @@ msgid ""
 msgstr ""
 
 #: warehouse/templates/pages/organizations.html:20
-#, fuzzy
-#| msgid "Removed trusted publisher for project "
 msgid "Set up trusted publishing for your organization's projects"
-msgstr "Forigis fidatan eldonanton por projekto "
+msgstr "Starigi fidatan eldonadon por la projektoj de via organizaĵo"
 
 #: warehouse/templates/pages/organizations.html:21
 msgid "Review your organization's history to see who changed what, and when"
@@ -10513,16 +10340,16 @@ msgid ""
 "The features are the same for every organization. For full details, see the "
 "<a href=\"%(href)s\">organization accounts documentation</a>."
 msgstr ""
+"La funkcioj estas la samaj por ĉia organizaĵo. Por plenaj detaloj, vidu <a "
+"href=\"%(href)s\">la dokumentaron pri organizaĵaj kontoj</a>."
 
 #: warehouse/templates/pages/organizations.html:32
-#, fuzzy
-#| msgid "Community donations"
 msgid "Community organization"
-msgstr "Komunumaj donacoj"
+msgstr "Komunuma organizaĵo"
 
 #: warehouse/templates/pages/organizations.html:35
 msgid "For community projects, maintained in the open by volunteers."
-msgstr ""
+msgstr "Por komunumaj projektoj mastrumataj malferme de volontuloj."
 
 #: warehouse/templates/pages/organizations.html:36
 msgid ""
@@ -10531,10 +10358,8 @@ msgid ""
 msgstr ""
 
 #: warehouse/templates/pages/organizations.html:38
-#, fuzzy
-#| msgid "This organization is not active"
 msgid "All organization features, at no cost"
-msgstr "Jen neaktiva organizaĵo"
+msgstr "Ĉiuj funkcioj de organizaĵo, senkoste"
 
 #: warehouse/templates/pages/organizations.html:39
 msgid "No payment or billing information required"
@@ -10543,29 +10368,23 @@ msgstr ""
 #: warehouse/templates/pages/organizations.html:40
 #: warehouse/templates/pages/organizations.html:61
 msgid "Applications are reviewed by the PyPI team"
-msgstr ""
+msgstr "Petojn konsideras la teamo de PyPI"
 
 #: warehouse/templates/pages/organizations.html:42
 msgid "Free for qualifying community projects"
-msgstr ""
+msgstr "Senkosta por komunumaj projektoj plenumantaj kriteriojn"
 
 #: warehouse/templates/pages/organizations.html:46
-#, fuzzy
-#| msgid "Community donations"
 msgid "Create a community organization"
-msgstr "Komunumaj donacoj"
+msgstr "Krei komunuman organizaĵon"
 
 #: warehouse/templates/pages/organizations.html:54
-#, fuzzy
-#| msgid "my-organization"
 msgid "Company organization"
-msgstr "mia-organizajho"
+msgstr "Firmaa organizaĵo"
 
 #: warehouse/templates/pages/organizations.html:57
-#, fuzzy
-#| msgid "There are no teams in the organization."
 msgid "For companies and other private organizations."
-msgstr "Mankas teamoj en la organizaĵo."
+msgstr "Por firmaoj kaj aliaj privataj organizaĵoj."
 
 #: warehouse/templates/pages/organizations.html:59
 msgid "All current organization features, on a monthly subscription"
@@ -10573,21 +10392,19 @@ msgstr ""
 
 #: warehouse/templates/pages/organizations.html:60
 msgid "Billed monthly by card through Stripe"
-msgstr ""
+msgstr "Ĉiumonata karta fakturado per Stripe"
 
 #: warehouse/templates/pages/organizations.html:63
 msgid "$5 per member, per month"
-msgstr ""
+msgstr "po kvin usonaj dolaro por ĉiu ano ĉiumonate"
 
 #: warehouse/templates/pages/organizations.html:67
-#, fuzzy
-#| msgid "Before you can delete your organization."
 msgid "Apply for a company organization"
-msgstr "Antaŭ ol vi povos forviŝi vian organizaĵon."
+msgstr "Peti por firmaa organizaĵo"
 
 #: warehouse/templates/pages/organizations.html:77
 msgid "Does your company need a PyPI service agreement?"
-msgstr ""
+msgstr "Ĉu via firmao bezonas servokontrakton kun PyPI?"
 
 #: warehouse/templates/pages/organizations.html:79
 msgid ""
@@ -10611,11 +10428,11 @@ msgstr ""
 
 #: warehouse/templates/pages/organizations.html:90
 msgid "PyPI Service Agreement Interest"
-msgstr ""
+msgstr "Intereso pri servokontrakto kun PyPI"
 
 #: warehouse/templates/pages/security-key-giveaway.html:7
 msgid "Two Titan security keys, one USB-A and one USB-C"
-msgstr ""
+msgstr "Du sekurecaj ŝlosiloj de Titan, unu por USB-A, la alia por USB-C"
 
 #: warehouse/templates/pages/security.html:9
 msgid "Reporting a security issue"
@@ -10730,10 +10547,8 @@ msgid ""
 msgstr "Depende de la farotaĵoj, vi eble ricevos pliajn retmesaĝojn."
 
 #: warehouse/templates/pages/security.html:57
-#, fuzzy
-#| msgid "This security policy was last updated on March 2024."
 msgid "This security policy was last updated in September 2026."
-msgstr "Ĉi tiu regularo pri sekureco laste ĝisdatiĝis la Marton de 2024."
+msgstr "Ĉi tiu regularo pri sekureco laste ĝisdatiĝis la Septembron de 2026."
 
 #: warehouse/templates/pages/sitemap.html:9
 msgid "PyPI site map"
@@ -10783,7 +10598,7 @@ msgid ""
 "Python's packaging ecosystem."
 msgstr ""
 "La Python Software Foundation kvestas kaj financas por plibonigi la pakadan "
-"ekosistemon de Python."
+"ekosistemon de Pitono."
 
 #: warehouse/templates/pages/sponsors.html:31
 msgid "Recent projects funded include:"
@@ -10794,8 +10609,8 @@ msgid ""
 "The successful relaunch of the Python Package Index, powered by the new "
 "'Warehouse' codebase"
 msgstr ""
-"La sukcesa relanĉo de la Python Package Index, funkcianta per la nova kodaro "
-"'Warehouse'"
+"La sukcesa relanĉo de la Pitono-Pakindekso, funkcianta per la nova kodaro «"
+"Warehouse»"
 
 #: warehouse/templates/pages/sponsors.html:36
 #, python-format
@@ -10874,7 +10689,7 @@ msgid ""
 "benefiting millions of Python users around the world."
 msgstr ""
 "Per via subteno, la PSF povas financadi plibonigojn de pakado, profitigante "
-"milionojn da uzantoj de Python en la tuta mondo."
+"milionojn da uzantoj de Pitono en la tuta mondo."
 
 #: warehouse/templates/pages/sponsors.html:87
 msgid "PSF Sponsorship"
@@ -10886,7 +10701,7 @@ msgid ""
 "community uses daily. This work can only be done with the generous financial "
 "support that you or your organization provides."
 msgstr ""
-"Ĉiuj tiuj iniciatoj helpas konservi kaj subteni la ilojn, kiujn la Python-"
+"Ĉiuj tiuj iniciatoj helpas konservi kaj subteni la ilojn, kiujn la Pitona "
 "komunumo uzas ĉiutage. Tiu farendaĵo estas farebla nur per la malavara "
 "financa subteno, kiun vi aŭ via organizo provizos."
 
@@ -10928,7 +10743,7 @@ msgstr "* Datumoj aktualaj dum la Marto de 2020"
 
 #: warehouse/templates/pages/sponsors.html:120
 msgid "Strengthen the Python ecosystem"
-msgstr "Fortikigu la Python-ekosistemon"
+msgstr "Fortikigu la Pitonan ekosistemon"
 
 #: warehouse/templates/pages/sponsors.html:122
 msgid ""
@@ -10947,7 +10762,7 @@ msgid ""
 "Enhance your company's reputation by investing in Python and the open source "
 "community."
 msgstr ""
-"Plibonigu la reputacion de via firmao per investado en Python kaj la "
+"Plibonigu la reputacion de via firmao per investado en Pitonon kaj la "
 "malfermitkoda komunumo."
 
 #: warehouse/templates/pages/stats.html:9
@@ -11075,7 +10890,7 @@ msgstr "Vi povas kombini serĉojn kaj klasigilajn filtrojn. Jen ekzemplo:"
 
 #: warehouse/templates/search/results.html:115
 msgid "Python 3 compatible projects"
-msgstr "Projektoj kongruaj kun Python 3"
+msgstr "Projektoj kongruaj kun Pitono 3"
 
 #: warehouse/templates/search/results.html:120
 msgid "Sphinx extensions that have a stable/production status"
@@ -11083,7 +10898,7 @@ msgstr "Sphinx-kromprogramoj de la stabila/produkta stato"
 
 #: warehouse/templates/search/results.html:125
 msgid "Projects related to \"graphics\" with OSI-approved licenses"
-msgstr "Projektoj rilataj al «grafiko» kun OSI-aprobitaj licencoj"
+msgstr "Projektoj rilataj al «grafiko» kun OSI-aprobitaj permesiloj"
 
 #: warehouse/templates/search/results.html:141
 #, python-format
